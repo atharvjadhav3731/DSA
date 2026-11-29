@@ -1,7 +1,7 @@
 {
-  "submissionTimestamp": "2026-10-11T17:54:52.830Z",
-  "runtime": "N/A",
-  "memoryUsage": "N/A",
+  "submissionTimestamp": "2026-11-29T18:45:47.494Z",
+  "runtime": "0 ms",
+  "memoryUsage": "42.29 MB",
   "difficulty": "Medium",
   "tags": [
     "Math"
@@ -9,6 +9,6 @@
   "platform": "LeetCode",
   "language": "Problem List",
   "problemTitle": "Reverse Integer",
-  "problemUrl": "https://leetcode.com/problems/reverse-integer/",
-  "submissionId": "dycac4"
+  "problemUrl": "https://leetcode.com/problems/reverse-integer/submissions/2206008880/",
+  "submissionId": "s2jlic"
 }
