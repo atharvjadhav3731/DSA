@@ -1,16 +1,14 @@
 {
-  "submissionTimestamp": "2026-11-25T23:38:02.516Z",
+  "submissionTimestamp": "2026-11-29T18:44:39.724Z",
   "runtime": "N/A",
   "memoryUsage": "N/A",
   "difficulty": "Medium",
   "tags": [
-    "Hash Table",
-    "String",
-    "Sliding Window"
+    "Math"
   ],
   "platform": "LeetCode",
   "language": "Problem List",
   "problemTitle": "0",
-  "problemUrl": "https://leetcode.com/problems/longest-substring-without-repeating-characters/description/",
-  "submissionId": "io0hbo"
+  "problemUrl": "https://leetcode.com/problems/reverse-integer/description/",
+  "submissionId": "k3n70"
 }
