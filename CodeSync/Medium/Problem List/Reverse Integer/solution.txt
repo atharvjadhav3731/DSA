@@ -1,22 +1,22 @@
 /*
  * Platform: LeetCode
  * Problem: Reverse Integer
- * URL: https://leetcode.com/problems/reverse-integer/
+ * URL: https://leetcode.com/problems/reverse-integer/submissions/2206008880/
  * Language: Problem List
  * Difficulty: Medium
  * Topics: Math
- * Runtime: N/A
- * Memory: N/A
- * Synced: 2026-10-11T17:54:52.830Z
+ * Runtime: 0 ms
+ * Memory: 42.29 MB
+ * Synced: 2026-11-29T18:45:47.494Z
  */
 
-int rev = 0;
+class Solution {
+    public int reverse(int x) {
+        int rev = 0;
 
         while (x != 0) {
             int digit = x % 10;
             x = x / 10;
 
             if (rev > Integer.MAX_VALUE / 10 ||
-
-class Solution {
-    public int reverse(int x) {
+                (rev == Integer.MAX_VALUE / 10 && digit > 7)) {
