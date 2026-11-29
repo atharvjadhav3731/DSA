@@ -7,7 +7,7 @@
  * Topics: Math
  * Runtime: 0 ms
  * Memory: 42.29 MB
- * Synced: 2026-11-29T18:56:17.380Z
+ * Synced: 2026-11-29T18:57:12.548Z
  */
 
 class Solution {
