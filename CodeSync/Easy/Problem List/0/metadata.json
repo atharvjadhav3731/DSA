@@ -1,15 +1,15 @@
 {
-  "submissionTimestamp": "2026-11-27T19:36:19.218Z",
+  "submissionTimestamp": "2026-12-01T13:10:11.482Z",
   "runtime": "N/A",
   "memoryUsage": "N/A",
   "difficulty": "Easy",
   "tags": [
     "Array",
-    "Two Pointers"
+    "Math"
   ],
   "platform": "LeetCode",
   "language": "Problem List",
   "problemTitle": "0",
-  "problemUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/description/",
-  "submissionId": "bfpwbu"
+  "problemUrl": "https://leetcode.com/problems/plus-one/description/",
+  "submissionId": "2dlyk5"
 }
