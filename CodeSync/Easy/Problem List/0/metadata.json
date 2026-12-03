@@ -1,19 +1,15 @@
 {
-  "submissionTimestamp": "2026-12-02T17:32:54.432Z",
+  "submissionTimestamp": "2026-12-03T17:05:14.516Z",
   "runtime": "N/A",
   "memoryUsage": "N/A",
   "difficulty": "Easy",
   "tags": [
     "Array",
-    "Hash Table",
-    "Math",
-    "Binary Search",
-    "Bit Manipulation",
-    "Sorting"
+    "Two Pointers"
   ],
   "platform": "LeetCode",
   "language": "Problem List",
   "problemTitle": "0",
-  "problemUrl": "https://leetcode.com/problems/missing-number/description/",
-  "submissionId": "hyro5s"
+  "problemUrl": "https://leetcode.com/problems/remove-element/description/",
+  "submissionId": "ktb9yg"
 }
