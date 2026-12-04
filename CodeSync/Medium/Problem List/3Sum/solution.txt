@@ -1,13 +1,13 @@
 /*
  * Platform: LeetCode
  * Problem: 3Sum
- * URL: https://leetcode.com/problems/3sum/
+ * URL: https://leetcode.com/problems/3sum/submissions/2209282934/
  * Language: Problem List
  * Difficulty: Medium
  * Topics: Array, Two Pointers, Sorting
  * Runtime: 1 ms
- * Memory: N/A
- * Synced: 2026-12-04T10:55:20.038Z
+ * Memory: 58.47 MB
+ * Synced: 2026-12-04T13:04:39.936Z
  */
 
 import java.util.*;
@@ -19,5 +19,3 @@ class Solution {
         Arrays.sort(nums);
 
         for (int i = 0; i < nums.length - 2; i++) {
-
-            // Skip duplicate first elements
