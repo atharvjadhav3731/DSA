@@ -7,7 +7,7 @@
  * Topics: Array, Two Pointers, Sorting
  * Runtime: 1 ms
  * Memory: 58.47 MB
- * Synced: 2026-12-04T13:04:39.936Z
+ * Synced: 2026-12-04T13:05:49.256Z
  */
 
 import java.util.*;
