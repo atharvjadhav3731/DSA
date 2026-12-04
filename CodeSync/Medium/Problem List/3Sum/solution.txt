@@ -1,13 +1,13 @@
 /*
  * Platform: LeetCode
  * Problem: 3Sum
- * URL: https://leetcode.com/problems/3sum/submissions/2193342590/
+ * URL: https://leetcode.com/problems/3sum/
  * Language: Problem List
  * Difficulty: Medium
  * Topics: Array, Two Pointers, Sorting
  * Runtime: 1 ms
- * Memory: 58.50 MB
- * Synced: 2026-11-10T17:10:36.249Z
+ * Memory: N/A
+ * Synced: 2026-12-04T10:55:20.038Z
  */
 
 import java.util.*;
