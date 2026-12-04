@@ -1,7 +1,7 @@
 {
-  "submissionTimestamp": "2026-11-10T17:10:36.249Z",
+  "submissionTimestamp": "2026-12-04T10:55:20.038Z",
   "runtime": "1 ms",
-  "memoryUsage": "58.50 MB",
+  "memoryUsage": "N/A",
   "difficulty": "Medium",
   "tags": [
     "Array",
@@ -11,6 +11,6 @@
   "platform": "LeetCode",
   "language": "Problem List",
   "problemTitle": "3Sum",
-  "problemUrl": "https://leetcode.com/problems/3sum/submissions/2193342590/",
+  "problemUrl": "https://leetcode.com/problems/3sum/",
   "submissionId": "tpirzg"
 }
