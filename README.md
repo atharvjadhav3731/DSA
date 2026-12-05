@@ -14,8 +14,8 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | Top Interview 150 | 15 | 150 |
 | LeetCode 100 Most Liked | 12 | 100 |
 | SQL 50 | 0 | 50 |
-| Strivers A2Z DSA Sheet | 22 | 455 |
-| Striver SDE Sheet | 15 | 191 |
+| Strivers A2Z DSA Sheet | 23 | 455 |
+| Striver SDE Sheet | 16 | 191 |
 | Love Babbar Sheet | 8 | 445 |
 | Code Army Sheet | 0 | 726 |
 | GFG 160 | 3 | 160 |
@@ -29,7 +29,7 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | 6 Companies 30 Days | 5 | 90 |
 | Striver 79 | 6 | 79 |
 | Atharva Patil's 150 Sheet | 6 | 150 |
-| AlgoMaster 300 | 3 | 300 |
+| AlgoMaster 300 | 4 | 300 |
 | Arsh DSA Sheet | 0 | 287 |
 | Neetcode 250 | 0 | 250 |
 | 20 Essential DSA Patterns | 0 | 180 |
