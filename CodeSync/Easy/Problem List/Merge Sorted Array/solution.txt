@@ -1,0 +1,23 @@
+/*
+ * Platform: LeetCode
+ * Problem: Merge Sorted Array
+ * URL: https://leetcode.com/problems/merge-sorted-array/
+ * Language: Problem List
+ * Difficulty: Easy
+ * Topics: Array, Two Pointers, Sorting
+ * Runtime: 0 ms
+ * Memory: N/A
+ * Synced: 2026-12-05T09:39:13.515Z
+ */
+
+p1--;
+            } else {
+        while (p1 >= 0 && p2 >= 0) {
+            if (nums1[p1] > nums2[p2]) {
+                nums1[p] = nums1[p1];
+        int p1 = m - 1;         
+        int p2 = n - 1;          
+        int p = m + n - 1;       
+
+class Solution {
+    public void merge(int[] nums1, int m, int[] nums2, int n) {
