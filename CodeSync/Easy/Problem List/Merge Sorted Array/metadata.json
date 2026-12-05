@@ -1,0 +1,16 @@
+{
+  "submissionTimestamp": "2026-12-05T09:39:13.515Z",
+  "runtime": "0 ms",
+  "memoryUsage": "N/A",
+  "difficulty": "Easy",
+  "tags": [
+    "Array",
+    "Two Pointers",
+    "Sorting"
+  ],
+  "platform": "LeetCode",
+  "language": "Problem List",
+  "problemTitle": "Merge Sorted Array",
+  "problemUrl": "https://leetcode.com/problems/merge-sorted-array/",
+  "submissionId": "6et925"
+}
