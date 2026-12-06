@@ -1,0 +1,22 @@
+/*
+ * Platform: LeetCode
+ * Problem: [python] "Case2" IS WRONG!
+ * URL: https://leetcode.com/problems/remove-element/
+ * Language: Problem List
+ * Difficulty: Easy
+ * Topics: Array, Two Pointers
+ * Runtime: 0 ms
+ * Memory: N/A
+ * Synced: 2026-12-06T17:53:08.097Z
+ */
+
+class Solution {
+    public int removeElement(int[] nums, int val) 
+    {
+        int iCount = 0;
+
+        for(int i = 0; i < nums.length; i++)
+        {
+            if(nums[i] != val)
+            {
+                nums[iCount] = nums[i];
