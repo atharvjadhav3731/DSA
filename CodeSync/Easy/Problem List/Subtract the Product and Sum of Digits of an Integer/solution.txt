@@ -7,9 +7,10 @@
  * Topics: Math
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-08T05:32:43.696Z
+ * Synced: 2026-12-08T05:33:39.796Z
  */
 
-int subtractProductAndSum(int n) {
-    
+int subtractProductAndSum(int n) 
+    while(n)    
+{
 }
