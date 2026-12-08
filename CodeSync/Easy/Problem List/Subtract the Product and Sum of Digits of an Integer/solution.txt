@@ -7,7 +7,7 @@
  * Topics: Math
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-08T05:07:32.449Z
+ * Synced: 2026-12-08T05:08:34.856Z
  */
 
 class Solution {
