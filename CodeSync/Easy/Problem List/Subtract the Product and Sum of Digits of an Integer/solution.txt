@@ -7,16 +7,17 @@
  * Topics: Math
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-08T05:34:25.456Z
+ * Synced: 2026-12-08T05:35:10.869Z
  */
 
 int subtractProductAndSum(int n) 
 {
-    int Digit = 0;
-    int Sum = 0;
-    int Mul = 1;
+    int iDigit = 0;
+    int iSum = 0;
+    int iMul = 1;
     while(n != 0)
     {
-        
+        iDigit = n % 10;
     }    
+        iSum = iSum + i
 }
