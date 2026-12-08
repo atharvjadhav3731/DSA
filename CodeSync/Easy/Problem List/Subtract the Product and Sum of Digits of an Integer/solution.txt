@@ -5,18 +5,15 @@
  * Language: Problem List
  * Difficulty: Easy
  * Topics: Math
- * Runtime: N/A
+ * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-08T05:35:57.969Z
+ * Synced: 2026-12-08T05:37:46.320Z
  */
 
-int iMul = 1;
-    while(n != 0)
-    {
-        iDigit = n % 10;
+iDigit = n % 10;
         iSum = iSum + iDigit;
         iMul = iMul * iDigit;
-        ino = ino / 10;
+        n = n / 10;
     }    
     return iMul - iSum;
 }
