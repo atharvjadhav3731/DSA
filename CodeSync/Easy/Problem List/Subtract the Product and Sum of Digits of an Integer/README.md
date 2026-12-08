@@ -7,7 +7,7 @@
 - Runtime: N/A
 - Memory: N/A
 - Problem URL: https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/
-- Synced: 2026-12-08T05:33:39.796Z
+- Synced: 2026-12-08T05:34:25.456Z
 
 ## Problem Description
 
