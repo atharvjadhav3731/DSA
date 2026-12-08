@@ -7,12 +7,19 @@
  * Topics: Math
  * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-08T05:37:46.320Z
+ * Synced: 2026-12-08T05:38:32.189Z
  */
 
 iDigit = n % 10;
         iSum = iSum + iDigit;
         iMul = iMul * iDigit;
+    {
+    while(n != 0)
+    int iMul = 1;
+    int iSum = 0;
+    int iDigit = 0;
+{
+int subtractProductAndSum(int n) 
         n = n / 10;
     }    
     return iMul - iSum;
