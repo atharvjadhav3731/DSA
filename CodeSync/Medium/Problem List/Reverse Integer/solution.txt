@@ -1,13 +1,13 @@
 /*
  * Platform: LeetCode
  * Problem: Reverse Integer
- * URL: https://leetcode.com/problems/reverse-integer/submissions/2206008880/
+ * URL: https://leetcode.com/problems/reverse-integer/description/
  * Language: Problem List
  * Difficulty: Medium
  * Topics: Math
- * Runtime: 0 ms
- * Memory: 42.29 MB
- * Synced: 2026-11-29T19:03:06.519Z
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-08T05:06:01.937Z
  */
 
 class Solution {
