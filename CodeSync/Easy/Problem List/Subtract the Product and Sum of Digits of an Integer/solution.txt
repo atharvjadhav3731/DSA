@@ -6,8 +6,8 @@
  * Difficulty: Easy
  * Topics: Math
  * Runtime: 0 ms
- * Memory: N/A
- * Synced: 2026-12-08T05:38:32.189Z
+ * Memory: 8.48 MB
+ * Synced: 2026-12-08T05:39:25.718Z
  */
 
 iDigit = n % 10;
