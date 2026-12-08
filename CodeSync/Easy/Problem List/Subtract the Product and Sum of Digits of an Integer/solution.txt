@@ -7,12 +7,12 @@
  * Topics: Math
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-08T05:06:29.280Z
+ * Synced: 2026-12-08T05:07:32.449Z
  */
 
 class Solution {
     public int subtractProductAndSum(int n) 
-            
     }
     {
+        
 }
