@@ -1,15 +1,14 @@
 {
-  "submissionTimestamp": "2026-12-03T17:05:14.516Z",
+  "submissionTimestamp": "2026-12-08T05:05:43.241Z",
   "runtime": "N/A",
   "memoryUsage": "N/A",
   "difficulty": "Easy",
   "tags": [
-    "Array",
-    "Two Pointers"
+    "Math"
   ],
   "platform": "LeetCode",
   "language": "Problem List",
   "problemTitle": "0",
-  "problemUrl": "https://leetcode.com/problems/remove-element/description/",
-  "submissionId": "ktb9yg"
+  "problemUrl": "https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/description/",
+  "submissionId": "2a4w5w"
 }
