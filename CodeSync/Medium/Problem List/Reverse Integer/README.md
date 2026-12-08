@@ -7,7 +7,7 @@
 - Runtime: N/A
 - Memory: N/A
 - Problem URL: https://leetcode.com/problems/reverse-integer/description/
-- Synced: 2026-12-08T05:09:23.881Z
+- Synced: 2026-12-08T05:10:11.971Z
 
 ## Problem Description
 
