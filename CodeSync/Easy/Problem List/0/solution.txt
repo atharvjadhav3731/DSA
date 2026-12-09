@@ -1,17 +1,21 @@
 /*
  * Platform: LeetCode
  * Problem: 0
- * URL: https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/description/
+ * URL: https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/
  * Language: Problem List
  * Difficulty: Easy
  * Topics: Math
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-08T05:05:43.241Z
+ * Synced: 2026-12-09T19:15:47.190Z
  */
 
-class Solution {
-    public int subtractProductAndSum(int n) {
-        
-    }
-}
+int subtractProductAndSum(int n) 
+{
+    int iDigit = 0;
+    int iSum = 0;
+    int iMul = 1;
+    while(n != 0)
+    {
+        iDigit = n % 10;
+        iSum = iSum + iDigit;
