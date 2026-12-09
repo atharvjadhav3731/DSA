@@ -1,0 +1,15 @@
+/*
+ * Platform: LeetCode
+ * Problem: 2256. Minimum Average Difference
+ * URL: https://leetcode.com/problems/minimum-average-difference/
+ * Language: Daily Question
+ * Difficulty: Medium
+ * Topics: Array, Prefix Sum
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-09T19:06:12.426Z
+ */
+
+int minimumAverageDifference(int* nums, int numsSize) {
+    
+}
