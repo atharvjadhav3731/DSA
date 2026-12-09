@@ -1,0 +1,16 @@
+{
+  "submissionTimestamp": "2026-12-09T19:14:38.842Z",
+  "runtime": "N/A",
+  "memoryUsage": "N/A",
+  "difficulty": "Medium",
+  "tags": [
+    "String",
+    "Dynamic Programming",
+    "Greedy"
+  ],
+  "platform": "LeetCode",
+  "language": "Daily Question",
+  "problemTitle": "2086. Minimum Number of Food Buckets to Feed the Hamsters",
+  "problemUrl": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/",
+  "submissionId": "f5df5q"
+}
