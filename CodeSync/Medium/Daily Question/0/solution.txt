@@ -1,17 +1,15 @@
 /*
  * Platform: LeetCode
  * Problem: 0
- * URL: https://leetcode.com/problems/find-two-non-overlapping-sub-arrays-each-with-target-sum/description/?envType=daily-question&envId=2026-09-17
+ * URL: https://leetcode.com/problems/minimum-average-difference/
  * Language: Daily Question
  * Difficulty: Medium
- * Topics: Array, Hash Table, Binary Search, Dynamic Programming, Sliding Window
+ * Topics: Array, Prefix Sum
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-09-17T15:30:45.252Z
+ * Synced: 2026-12-09T19:07:04.346Z
  */
 
-class Solution {
-    public int minSumOfLengths(int[] arr, int target) {
-        
-    }
+int minimumAverageDifference(int* nums, int numsSize) {
+    
 }
