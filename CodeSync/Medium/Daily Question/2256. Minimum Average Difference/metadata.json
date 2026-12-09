@@ -1,0 +1,15 @@
+{
+  "submissionTimestamp": "2026-12-09T19:06:12.426Z",
+  "runtime": "N/A",
+  "memoryUsage": "N/A",
+  "difficulty": "Medium",
+  "tags": [
+    "Array",
+    "Prefix Sum"
+  ],
+  "platform": "LeetCode",
+  "language": "Daily Question",
+  "problemTitle": "2256. Minimum Average Difference",
+  "problemUrl": "https://leetcode.com/problems/minimum-average-difference/",
+  "submissionId": "rvrij6"
+}
