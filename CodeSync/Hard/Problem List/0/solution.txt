@@ -1,23 +1,27 @@
 /*
  * Platform: LeetCode
  * Problem: 0
- * URL: https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/description/
+ * URL: https://leetcode.com/problems/match-substring-after-replacement/solutions/8639574/a-bit-for-every-attempt-shift-and-bitmas-ou5l/
  * Language: Problem List
  * Difficulty: Hard
- * Topics: Array, Binary Search
+ * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-11-30T17:42:54.248Z
+ * Synced: 2026-12-09T19:13:38.795Z
  */
 
-class Solution {
-    public int findMin(int[] nums) {
-        int left = 0;
-        int right = nums.length - 1;
+class Solution:
+    def matchReplacement(self, s: str, sub: str, mappings: list[list[str]]) -> bool:
+        place = defaultdict(int)  # place[c]: where c stands in sub, as bits
+        for j, c in enumerate(sub):
+            place[c] |= 1 << j
+        fits = place.copy()  # fits[ch]: the places of sub where ch is accepted
+        for old, new in mappings:
+            fits[new] |= place[old]
 
-        while (left < right) {
-            int mid = left + (right - left) / 2;
-
-            if (nums[mid] < nums[right]) {
-                right = mid;
-            }
+        state, last = 0, 1 << len(sub) - 1
+        for ch in s:
+            state = (state << 1 | 1) & fits[ch]  # bit j: the last j + 1 characters of s fit the first j + 1 of sub
+            if state & last:
+                return True
+        return False
