@@ -1,0 +1,15 @@
+/*
+ * Platform: LeetCode
+ * Problem: 2086. Minimum Number of Food Buckets to Feed the Hamsters
+ * URL: https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/
+ * Language: Daily Question
+ * Difficulty: Medium
+ * Topics: String, Dynamic Programming, Greedy
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-09T19:14:38.842Z
+ */
+
+int minimumBuckets(char* hamsters) {
+    
+}
