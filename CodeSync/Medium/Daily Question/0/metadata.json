@@ -1,18 +1,15 @@
 {
-  "submissionTimestamp": "2026-09-17T15:30:45.252Z",
+  "submissionTimestamp": "2026-12-09T19:07:04.346Z",
   "runtime": "N/A",
   "memoryUsage": "N/A",
   "difficulty": "Medium",
   "tags": [
     "Array",
-    "Hash Table",
-    "Binary Search",
-    "Dynamic Programming",
-    "Sliding Window"
+    "Prefix Sum"
   ],
   "platform": "LeetCode",
   "language": "Daily Question",
   "problemTitle": "0",
-  "problemUrl": "https://leetcode.com/problems/find-two-non-overlapping-sub-arrays-each-with-target-sum/description/?envType=daily-question&envId=2026-09-17",
-  "submissionId": "7g7k37"
+  "problemUrl": "https://leetcode.com/problems/minimum-average-difference/",
+  "submissionId": "w9g9zl"
 }
