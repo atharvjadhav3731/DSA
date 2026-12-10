@@ -1,17 +1,15 @@
 {
-  "submissionTimestamp": "2026-12-10T18:53:49.021Z",
+  "submissionTimestamp": "2026-12-10T18:53:57.498Z",
   "runtime": "N/A",
   "memoryUsage": "N/A",
   "difficulty": "Medium",
   "tags": [
-    "Two Pointers",
-    "String",
-    "Dynamic Programming",
-    "Manacher"
+    "Array",
+    "Binary Search"
   ],
   "platform": "LeetCode",
   "language": "Problem List",
   "problemTitle": "0",
-  "problemUrl": "https://leetcode.com/problems/longest-palindromic-substring/",
-  "submissionId": "1866hn"
+  "problemUrl": "https://leetcode.com/problems/search-in-rotated-sorted-array/",
+  "submissionId": "e47ib3"
 }
