@@ -7,7 +7,7 @@
 - Runtime: 0 ms
 - Memory: 8.37 MB
 - Problem URL: https://leetcode.com/submissions/detail/2213445573/
-- Synced: 2026-12-10T18:54:28.728Z
+- Synced: 2026-12-10T18:55:55.465Z
 
 ## Problem Description
 
