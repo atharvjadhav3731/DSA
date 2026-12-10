@@ -4,10 +4,10 @@
 - Language: Favorite
 - Difficulty: Hard
 - Topics: Uncategorized
-- Runtime: 5 ms
-- Memory: 77.00 MB
-- Problem URL: https://leetcode.com/submissions/detail/2176470706/
-- Synced: 2026-11-04T18:03:14.547Z
+- Runtime: 0 ms
+- Memory: 8.37 MB
+- Problem URL: https://leetcode.com/submissions/detail/2213445573/
+- Synced: 2026-12-10T18:52:56.678Z
 
 ## Problem Description
 
