@@ -1,15 +1,15 @@
 /*
  * Platform: LeetCode
  * Problem: 0
- * URL: https://leetcode.com/problems/longest-palindromic-substring/
+ * URL: https://leetcode.com/problems/search-in-rotated-sorted-array/
  * Language: Problem List
  * Difficulty: Medium
- * Topics: Two Pointers, String, Dynamic Programming, Manacher
+ * Topics: Array, Binary Search
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-10T18:53:49.021Z
+ * Synced: 2026-12-10T18:53:57.498Z
  */
 
-char* longestPalindrome(char* s) {
+int search(int* nums, int numsSize, int target) {
     
 }
