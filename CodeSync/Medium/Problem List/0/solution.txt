@@ -1,22 +1,15 @@
 /*
  * Platform: LeetCode
  * Problem: 0
- * URL: https://leetcode.com/problems/reverse-integer/description/
+ * URL: https://leetcode.com/problems/longest-substring-without-repeating-characters/
  * Language: Problem List
  * Difficulty: Medium
- * Topics: Math
+ * Topics: Hash Table, String, Sliding Window
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-08T05:05:15.938Z
+ * Synced: 2026-12-10T18:53:31.748Z
  */
 
-class Solution {
-    public int reverse(int x) {
-        int rev = 0;
-
-        while (x != 0) {
-            int digit = x % 10;
-            x = x / 10;
-
-            if (rev > Integer.MAX_VALUE / 10 ||
-                (rev == Integer.MAX_VALUE / 10 && digit > 7)) {
+int lengthOfLongestSubstring(char* s) {
+    
+}
