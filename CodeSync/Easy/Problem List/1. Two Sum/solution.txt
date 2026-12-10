@@ -1,17 +1,21 @@
 /*
  * Platform: LeetCode
  * Problem: 1. Two Sum
- * URL: https://leetcode.com/problems/two-sum/description/
+ * URL: https://leetcode.com/problems/two-sum/
  * Language: Problem List
  * Difficulty: Easy
  * Topics: Array, Hash Table
- * Runtime: N/A
+ * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-10-13T17:53:37.280Z
+ * Synced: 2026-12-10T18:55:23.285Z
  */
 
 class Solution {
     public int[] twoSum(int[] nums, int target) {
-        
-    }
-}
+        int [] arr = new int[2];
+        for(int i = 0; i<nums.length; i++){
+            for(int j=i+1; j<nums.length; j++){
+                if(nums[i] + nums[j]==target){
+                    arr[0]=i;
+                    arr[1]=j;
+                    break;
