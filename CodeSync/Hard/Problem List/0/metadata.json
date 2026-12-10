@@ -1,14 +1,18 @@
 {
-  "submissionTimestamp": "2026-12-09T19:13:38.795Z",
+  "submissionTimestamp": "2026-12-10T18:54:04.948Z",
   "runtime": "N/A",
   "memoryUsage": "N/A",
   "difficulty": "Hard",
   "tags": [
-    "Uncategorized"
+    "Array",
+    "Two Pointers",
+    "Dynamic Programming",
+    "Stack",
+    "Monotonic Stack"
   ],
   "platform": "LeetCode",
   "language": "Problem List",
   "problemTitle": "0",
-  "problemUrl": "https://leetcode.com/problems/match-substring-after-replacement/solutions/8639574/a-bit-for-every-attempt-shift-and-bitmas-ou5l/",
-  "submissionId": "8b8zer"
+  "problemUrl": "https://leetcode.com/problems/trapping-rain-water/",
+  "submissionId": "l90djm"
 }
