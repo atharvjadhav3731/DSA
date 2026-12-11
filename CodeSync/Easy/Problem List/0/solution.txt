@@ -1,21 +1,15 @@
 /*
  * Platform: LeetCode
  * Problem: 0
- * URL: https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/
+ * URL: https://leetcode.com/problems/remove-duplicates-from-sorted-array/
  * Language: Problem List
  * Difficulty: Easy
- * Topics: Math
+ * Topics: Array, Two Pointers
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-09T19:15:47.190Z
+ * Synced: 2026-12-11T19:19:05.596Z
  */
 
-int subtractProductAndSum(int n) 
-{
-    int iDigit = 0;
-    int iSum = 0;
-    int iMul = 1;
-    while(n != 0)
-    {
-        iDigit = n % 10;
-        iSum = iSum + iDigit;
+int removeDuplicates(int* nums, int numsSize) {
+    
+}
