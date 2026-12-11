@@ -1,15 +1,15 @@
 /*
  * Platform: LeetCode
  * Problem: 0
- * URL: https://leetcode.com/problems/search-in-rotated-sorted-array/
+ * URL: https://leetcode.com/problems/add-binary/
  * Language: Problem List
  * Difficulty: Medium
- * Topics: Array, Binary Search
+ * Topics: Math, String, Bit Manipulation, Simulation
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-10T18:53:57.498Z
+ * Synced: 2026-12-11T19:19:26.530Z
  */
 
-int search(int* nums, int numsSize, int target) {
+char* addBinary(char* a, char* b) {
     
 }
