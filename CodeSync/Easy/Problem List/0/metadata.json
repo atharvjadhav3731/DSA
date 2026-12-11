@@ -1,14 +1,15 @@
 {
-  "submissionTimestamp": "2026-12-09T19:15:47.190Z",
+  "submissionTimestamp": "2026-12-11T19:19:05.596Z",
   "runtime": "N/A",
   "memoryUsage": "N/A",
   "difficulty": "Easy",
   "tags": [
-    "Math"
+    "Array",
+    "Two Pointers"
   ],
   "platform": "LeetCode",
   "language": "Problem List",
   "problemTitle": "0",
-  "problemUrl": "https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/",
-  "submissionId": "fxb8em"
+  "problemUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+  "submissionId": "8ybbz7"
 }
