@@ -6,8 +6,8 @@
  * Difficulty: Easy
  * Topics: Math, Bit Manipulation, Recursion
  * Runtime: 0 ms
- * Memory: N/A
- * Synced: 2026-12-12T07:00:58.614Z
+ * Memory: 8.25 MB
+ * Synced: 2026-12-12T07:03:46.155Z
  */
 
 bool isPowerOfTwo(int n) 
