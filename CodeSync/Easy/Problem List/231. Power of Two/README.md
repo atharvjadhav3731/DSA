@@ -7,7 +7,7 @@
 - Runtime: N/A
 - Memory: N/A
 - Problem URL: https://leetcode.com/problems/power-of-two/
-- Synced: 2026-12-12T06:51:33.865Z
+- Synced: 2026-12-12T06:52:19.021Z
 
 ## Problem Description
 
