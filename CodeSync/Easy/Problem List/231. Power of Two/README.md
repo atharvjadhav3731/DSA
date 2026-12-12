@@ -7,7 +7,7 @@
 - Runtime: 0 ms
 - Memory: 8.25 MB
 - Problem URL: https://leetcode.com/problems/power-of-two/
-- Synced: 2026-12-12T10:23:55.424Z
+- Synced: 2026-12-12T10:28:02.327Z
 
 ## Problem Description
 
