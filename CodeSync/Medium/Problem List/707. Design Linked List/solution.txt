@@ -1,0 +1,25 @@
+/*
+ * Platform: LeetCode
+ * Problem: 707. Design Linked List
+ * URL: https://leetcode.com/problems/design-linked-list/
+ * Language: Problem List
+ * Difficulty: Medium
+ * Topics: Linked List, Design
+ * Runtime: 39 ms
+ * Memory: N/A
+ * Synced: 2026-12-12T06:43:37.633Z
+ */
+
+* MyLinkedList* obj = myLinkedListCreate();
+ * int param_1 = myLinkedListGet(obj, index);
+ 
+ * myLinkedListAddAtHead(obj, val);
+ 
+ * myLinkedListAddAtTail(obj, val);
+ 
+ * myLinkedListAddAtIndex(obj, index, val);
+ 
+ * myLinkedListDeleteAtIndex(obj, index);
+ 
+ * myLinkedListFree(obj);
+*/
