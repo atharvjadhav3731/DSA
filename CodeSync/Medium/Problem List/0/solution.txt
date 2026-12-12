@@ -1,15 +1,26 @@
 /*
  * Platform: LeetCode
  * Problem: 0
- * URL: https://leetcode.com/problems/add-binary/
+ * URL: https://leetcode.com/problems/design-linked-list/
  * Language: Problem List
  * Difficulty: Medium
- * Topics: Math, String, Bit Manipulation, Simulation
- * Runtime: N/A
+ * Topics: Linked List, Design
+ * Runtime: 39 ms
  * Memory: N/A
- * Synced: 2026-12-11T19:19:26.530Z
+ * Synced: 2026-12-12T06:38:37.190Z
  */
 
-char* addBinary(char* a, char* b) {
+typedef struct {
+    
+} MyLinkedList;
+
+
+MyLinkedList* myLinkedListCreate() {
     
 }
+
+int myLinkedListGet(MyLinkedList* obj, int index) {
+    
+}
+
+void myLinkedListAddAtHead(MyLinkedList* obj, int val) {
