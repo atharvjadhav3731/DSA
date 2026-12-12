@@ -5,19 +5,19 @@
  * Language: Problem List
  * Difficulty: Easy
  * Topics: Math, Bit Manipulation, Recursion
- * Runtime: N/A
+ * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-12T06:53:22.049Z
+ * Synced: 2026-12-12T07:00:58.614Z
  */
 
 bool isPowerOfTwo(int n) 
 {
-    if(n < 0)
+    if(n <= 0)
     {
         return false;
     }
-    else if( n & (n - 1) == 0 )
+    else if((n & (n - 1)) == 0)
     {
         return true;
     }
-}
+    return false;
