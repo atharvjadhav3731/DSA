@@ -1,17 +1,15 @@
 {
-  "submissionTimestamp": "2026-12-11T19:19:26.530Z",
-  "runtime": "N/A",
+  "submissionTimestamp": "2026-12-12T06:38:37.190Z",
+  "runtime": "39 ms",
   "memoryUsage": "N/A",
   "difficulty": "Medium",
   "tags": [
-    "Math",
-    "String",
-    "Bit Manipulation",
-    "Simulation"
+    "Linked List",
+    "Design"
   ],
   "platform": "LeetCode",
   "language": "Problem List",
   "problemTitle": "0",
-  "problemUrl": "https://leetcode.com/problems/add-binary/",
-  "submissionId": "lmugci"
+  "problemUrl": "https://leetcode.com/problems/design-linked-list/",
+  "submissionId": "gky80m"
 }
