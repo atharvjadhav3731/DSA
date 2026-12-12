@@ -7,17 +7,10 @@
  * Topics: Math, Bit Manipulation, Recursion
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-12T06:49:49.883Z
+ * Synced: 2026-12-12T06:51:33.865Z
  */
 
 bool isPowerOfTwo(int n) 
 {
-    if((n % 2 == 0) && (n - 1) % 2! = 0)
-    {
-        return true;
-    }    
-    else
-    {
-        retur false;
-    }
+    if(n & (n -1) == )
 }
