@@ -1,0 +1,16 @@
+/*
+ * Platform: LeetCode
+ * Problem: 231. Power of Two
+ * URL: https://leetcode.com/problems/power-of-two/
+ * Language: Problem List
+ * Difficulty: Easy
+ * Topics: Math, Bit Manipulation, Recursion
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-12T06:42:44.639Z
+ */
+
+bool isPowerOfTwo(int n) 
+    if    
+{
+}
