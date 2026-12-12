@@ -1,15 +1,16 @@
 {
-  "submissionTimestamp": "2026-12-11T19:19:22.658Z",
+  "submissionTimestamp": "2026-12-12T06:41:07.927Z",
   "runtime": "N/A",
   "memoryUsage": "N/A",
   "difficulty": "Easy",
   "tags": [
-    "Array",
-    "Math"
+    "Math",
+    "Bit Manipulation",
+    "Recursion"
   ],
   "platform": "LeetCode",
   "language": "Problem List",
   "problemTitle": "0",
-  "problemUrl": "https://leetcode.com/problems/plus-one/",
-  "submissionId": "e0urii"
+  "problemUrl": "https://leetcode.com/problems/power-of-two/",
+  "submissionId": "o3p4oc"
 }
