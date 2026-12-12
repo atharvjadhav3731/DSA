@@ -7,7 +7,7 @@
 - Runtime: 39 ms
 - Memory: N/A
 - Problem URL: https://leetcode.com/problems/design-linked-list/
-- Synced: 2026-12-12T06:43:37.633Z
+- Synced: 2026-12-12T10:28:01.525Z
 
 ## Problem Description
 
