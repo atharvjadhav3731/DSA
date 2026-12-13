@@ -1,16 +1,16 @@
 {
-  "submissionTimestamp": "2026-12-13T18:55:03.309Z",
+  "submissionTimestamp": "2026-12-13T18:55:28.906Z",
   "runtime": "N/A",
   "memoryUsage": "N/A",
   "difficulty": "Easy",
   "tags": [
+    "Array",
     "Hash Table",
-    "Linked List",
-    "Two Pointers"
+    "Sorting"
   ],
   "platform": "LeetCode",
   "language": "Problem List",
   "problemTitle": "0",
-  "problemUrl": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
-  "submissionId": "61bwo6"
+  "problemUrl": "https://leetcode.com/problems/contains-duplicate/",
+  "submissionId": "yxhru7"
 }
