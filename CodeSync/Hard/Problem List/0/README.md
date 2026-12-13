@@ -7,7 +7,7 @@
 - Runtime: N/A
 - Memory: N/A
 - Problem URL: https://leetcode.com/problems/trapping-rain-water/
-- Synced: 2026-12-10T18:54:04.948Z
+- Synced: 2026-12-13T18:54:46.146Z
 
 ## Problem Description
 
