@@ -1,16 +1,16 @@
 {
-  "submissionTimestamp": "2026-12-12T06:41:07.927Z",
+  "submissionTimestamp": "2026-12-13T18:55:03.309Z",
   "runtime": "N/A",
   "memoryUsage": "N/A",
   "difficulty": "Easy",
   "tags": [
-    "Math",
-    "Bit Manipulation",
-    "Recursion"
+    "Hash Table",
+    "Linked List",
+    "Two Pointers"
   ],
   "platform": "LeetCode",
   "language": "Problem List",
   "problemTitle": "0",
-  "problemUrl": "https://leetcode.com/problems/power-of-two/",
-  "submissionId": "o3p4oc"
+  "problemUrl": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
+  "submissionId": "61bwo6"
 }
