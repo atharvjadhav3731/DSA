@@ -1,15 +1,23 @@
 /*
  * Platform: LeetCode
  * Problem: 0
- * URL: https://leetcode.com/problems/power-of-two/
+ * URL: https://leetcode.com/problems/intersection-of-two-linked-lists/
  * Language: Problem List
  * Difficulty: Easy
- * Topics: Math, Bit Manipulation, Recursion
+ * Topics: Hash Table, Linked List, Two Pointers
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-12T06:41:07.927Z
+ * Synced: 2026-12-13T18:55:03.309Z
  */
 
-bool isPowerOfTwo(int n) {
+/**
+ * Definition for singly-linked list.
+ * struct ListNode {
+ *     int val;
+ *     struct ListNode *next;
+ * };
+ */
+struct ListNode *getIntersectionNode(struct ListNode *headA, struct ListNode 
+*headB) {
     
 }
