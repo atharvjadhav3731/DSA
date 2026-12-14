@@ -7,17 +7,24 @@
  * Topics: Math, Greedy
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-14T05:32:22.262Z
+ * Synced: 2026-12-14T05:33:33.013Z
  */
 
-iDigit = num % 10
-        num = num / 10
-    {
-    while(num != 0)
-    int iDigit = 0;
-int maximum69Number (int num) 
 {
-        if(iDigit = 6)
-        {
             iDigit = 9;
         }
+        else
+        if(iDigit = 6)
+        iDigit = num % 10
+    {
+    while(num != 0)
+        {
+            num = num / 10
+        }
+        
+
+    }
+}
+    int iDigit = 0;
+{
+int maximum69Number (int num)
