@@ -7,7 +7,7 @@
  * Topics: Math, Greedy
  * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-14T05:52:26.113Z
+ * Synced: 2026-12-14T05:56:01.303Z
  */
 
 {
@@ -23,7 +23,6 @@
     int itemp = num;
 {
         }
-int maximum69Number (int num) 
         iposition = iposition * 10;
     }
     return num + (3 * iChange);
