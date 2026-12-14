@@ -7,13 +7,13 @@
  * Topics: Math, Greedy
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-14T05:41:35.900Z
+ * Synced: 2026-12-14T05:42:21.349Z
  */
 
 {
             num = num + (3 * iposition);
         }
-        num = num 
+        num = num / 10;
         if(iDigit == 6)
         iDigit = num % 10
     {
@@ -24,4 +24,6 @@
 int maximum69Number (int num) 
     int iposition = 1;
 
+        iposition = iposition * 10;
+    return num;
 }
