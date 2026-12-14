@@ -7,19 +7,19 @@
  * Topics: Math, Greedy
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-14T05:34:38.367Z
+ * Synced: 2026-12-14T05:37:13.770Z
  */
 
 {
             iDigit = 9;
         }
         else
-        if(iDigit = 6)
+        if(iDigit == 6)
         iDigit = num % 10
     {
     while(num != 0)
         {
-            num = num / 10
+            num = num / 10;
         }
     }
 }
