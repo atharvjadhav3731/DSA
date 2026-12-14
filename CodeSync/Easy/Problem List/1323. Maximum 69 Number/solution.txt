@@ -7,7 +7,7 @@
  * Topics: Math, Greedy
  * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-14T05:51:25.422Z
+ * Synced: 2026-12-14T05:52:26.113Z
  */
 
 {
