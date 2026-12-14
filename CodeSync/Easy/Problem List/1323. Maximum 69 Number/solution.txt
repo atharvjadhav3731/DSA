@@ -7,7 +7,7 @@
  * Topics: Math, Greedy
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-14T05:37:13.770Z
+ * Synced: 2026-12-14T05:38:02.017Z
  */
 
 {
@@ -22,7 +22,10 @@
             num = num / 10;
         }
     }
-}
     int iDigit = 0;
 {
-int maximum69Number (int num)
+int maximum69Number (int num) 
+    int temp = num;
+    int iposition = 1;
+    
+}
