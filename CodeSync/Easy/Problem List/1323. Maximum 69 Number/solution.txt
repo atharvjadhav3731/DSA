@@ -7,7 +7,7 @@
  * Topics: Math, Greedy
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-14T05:33:33.013Z
+ * Synced: 2026-12-14T05:34:38.367Z
  */
 
 {
@@ -21,8 +21,6 @@
         {
             num = num / 10
         }
-        
-
     }
 }
     int iDigit = 0;
