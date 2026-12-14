@@ -1,0 +1,15 @@
+/*
+ * Platform: LeetCode
+ * Problem: 1323. Maximum 69 Number
+ * URL: https://leetcode.com/problems/maximum-69-number/
+ * Language: Problem List
+ * Difficulty: Easy
+ * Topics: Math, Greedy
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-14T05:15:56.931Z
+ */
+
+int maximum69Number (int num) {
+    
+}
