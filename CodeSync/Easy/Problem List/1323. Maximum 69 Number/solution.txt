@@ -7,14 +7,15 @@
  * Topics: Math, Greedy
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-14T05:24:13.154Z
+ * Synced: 2026-12-14T05:24:59.051Z
  */
 
 int maximum69Number (int num) 
     while(num != 0)
 {
     {
-
+        iDigit = num % 10
     }
     int iDigit = 0;
+        i
 }
