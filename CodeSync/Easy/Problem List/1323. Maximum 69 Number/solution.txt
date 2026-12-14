@@ -7,25 +7,21 @@
  * Topics: Math, Greedy
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-14T05:40:50.083Z
+ * Synced: 2026-12-14T05:41:35.900Z
  */
 
 {
             num = num + (3 * iposition);
         }
-        else
+        num = num 
         if(iDigit == 6)
         iDigit = num % 10
     {
     while(num != 0)
-        {
-            num = num / 10;
-        }
     }
     int iDigit = 0;
 {
 int maximum69Number (int num) 
-    int temp = num;
     int iposition = 1;
 
 }
