@@ -5,25 +5,26 @@
  * Language: Problem List
  * Difficulty: Easy
  * Topics: Math, Greedy
- * Runtime: N/A
+ * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-14T05:44:55.898Z
+ * Synced: 2026-12-14T05:51:25.422Z
  */
 
 {
-            num = num + (3 * iposition);
-        }
-        num = num / 10;
+            iChange = iposition;
+        itemp = itemp / 10;
         if(iDigit == 6)
-        iDigit = num % 10
+        iDigit = itemp % 10;
     {
-    while(num != 0)
-    }
+    while(itemp != 0)
     int iDigit = 0;
-{
-int maximum69Number (int num) 
+    int iChange = 0;
     int iposition = 1;
-
+    int itemp = num;
+{
+        }
+int maximum69Number (int num) 
         iposition = iposition * 10;
-    return num;
+    }
+    return num + (3 * iChange);
 }
