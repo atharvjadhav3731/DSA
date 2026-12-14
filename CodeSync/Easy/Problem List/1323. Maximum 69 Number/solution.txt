@@ -7,11 +7,11 @@
  * Topics: Math, Greedy
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-14T05:38:02.017Z
+ * Synced: 2026-12-14T05:38:51.501Z
  */
 
 {
-            iDigit = 9;
+            num = 
         }
         else
         if(iDigit == 6)
@@ -27,5 +27,5 @@
 int maximum69Number (int num) 
     int temp = num;
     int iposition = 1;
-    
+
 }
