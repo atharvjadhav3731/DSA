@@ -7,11 +7,11 @@
  * Topics: Math, Greedy
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-14T05:38:51.501Z
+ * Synced: 2026-12-14T05:40:50.083Z
  */
 
 {
-            num = 
+            num = num + (3 * iposition);
         }
         else
         if(iDigit == 6)
