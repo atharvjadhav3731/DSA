@@ -6,8 +6,8 @@
  * Difficulty: Easy
  * Topics: Math, Greedy
  * Runtime: 0 ms
- * Memory: N/A
- * Synced: 2026-12-14T05:56:01.303Z
+ * Memory: 8.60 MB
+ * Synced: 2026-12-14T05:57:39.613Z
  */
 
 {
