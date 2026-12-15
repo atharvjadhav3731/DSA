@@ -7,7 +7,7 @@
  * Topics: Array, Hash Table
  * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-11T19:19:41.655Z
+ * Synced: 2026-12-15T19:48:35.897Z
  */
 
 class Solution {
@@ -19,3 +19,11 @@ class Solution {
                     arr[0]=i;
                     arr[1]=j;
                     break;
+
+
+                }
+            }
+        }
+        return arr;
+        
+    }
