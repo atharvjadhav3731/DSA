@@ -1,0 +1,22 @@
+/*
+ * Platform: LeetCode
+ * Problem: 9. Palindrome Number
+ * URL: https://leetcode.com/problems/palindrome-number/
+ * Language: Problem List
+ * Difficulty: Easy
+ * Topics: Math
+ * Runtime: 0 ms
+ * Memory: N/A
+ * Synced: 2026-12-16T09:03:05.550Z
+ */
+
+bool isPalindrome(int x) 
+{
+    int itemp = 0;
+    long iRev = 0;
+    int iDigit = 0;
+
+    itemp = x;
+
+    if( x < 0)
+    {
