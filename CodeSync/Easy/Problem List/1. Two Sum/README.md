@@ -7,7 +7,7 @@
 - Runtime: 0 ms
 - Memory: 46.75 MB
 - Problem URL: https://leetcode.com/problems/two-sum/
-- Synced: 2026-12-16T08:39:49.732Z
+- Synced: 2026-12-16T08:41:41.191Z
 
 ## Problem Description
 
