@@ -1,15 +1,21 @@
 /*
  * Platform: LeetCode
  * Problem: 0
- * URL: https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/
+ * URL: https://leetcode.com/problems/pascals-triangle/
  * Language: Problem List
  * Difficulty: Easy
- * Topics: Math, Bit Manipulation
+ * Topics: Array, Dynamic Programming
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-17T07:35:51.695Z
+ * Synced: 2026-12-17T10:07:34.219Z
  */
 
-int numberOfSteps(int num) {
+/**
+ * Return an array of arrays of size *returnSize.
+ * The sizes of the arrays are returned as *returnColumnSizes array.
+ * Note: Both returned array and *columnSizes array must be malloced, assume caller 
+ calls free().
+ */
+int** generate(int numRows, int* returnSize, int** returnColumnSizes) {
     
 }
