@@ -7,7 +7,7 @@
  * Topics: Math
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-17T07:38:49.103Z
+ * Synced: 2026-12-17T10:05:56.036Z
  */
 
 int reverse(int x)
