@@ -1,15 +1,15 @@
 /*
  * Platform: LeetCode
  * Problem: 0
- * URL: https://leetcode.com/problems/maximum-69-number/
+ * URL: https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/
  * Language: Problem List
  * Difficulty: Easy
- * Topics: Math, Greedy
+ * Topics: Math, Bit Manipulation
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-14T05:14:59.139Z
+ * Synced: 2026-12-17T07:35:51.695Z
  */
 
-int maximum69Number (int num) {
+int numberOfSteps(int num) {
     
 }
