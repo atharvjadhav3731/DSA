@@ -7,7 +7,7 @@
 - Runtime: 0 ms
 - Memory: 8.50 MB
 - Problem URL: https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/
-- Synced: 2026-12-17T07:48:20.030Z
+- Synced: 2026-12-17T09:45:57.359Z
 
 ## Problem Description
 
