@@ -1,15 +1,15 @@
 {
-  "submissionTimestamp": "2026-12-14T05:14:59.139Z",
+  "submissionTimestamp": "2026-12-17T07:35:51.695Z",
   "runtime": "N/A",
   "memoryUsage": "N/A",
   "difficulty": "Easy",
   "tags": [
     "Math",
-    "Greedy"
+    "Bit Manipulation"
   ],
   "platform": "LeetCode",
   "language": "Problem List",
   "problemTitle": "0",
-  "problemUrl": "https://leetcode.com/problems/maximum-69-number/",
-  "submissionId": "86111"
+  "problemUrl": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/",
+  "submissionId": "semwxa"
 }
