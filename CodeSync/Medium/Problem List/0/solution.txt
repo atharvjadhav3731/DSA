@@ -1,26 +1,15 @@
 /*
  * Platform: LeetCode
  * Problem: 0
- * URL: https://leetcode.com/problems/design-linked-list/
+ * URL: https://leetcode.com/problems/reverse-integer/
  * Language: Problem List
  * Difficulty: Medium
- * Topics: Linked List, Design
- * Runtime: 39 ms
+ * Topics: Math
+ * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-12T06:38:37.190Z
+ * Synced: 2026-12-17T07:33:49.520Z
  */
 
-typedef struct {
-    
-} MyLinkedList;
+int reverse(int x){
 
-
-MyLinkedList* myLinkedListCreate() {
-    
 }
-
-int myLinkedListGet(MyLinkedList* obj, int index) {
-    
-}
-
-void myLinkedListAddAtHead(MyLinkedList* obj, int val) {
