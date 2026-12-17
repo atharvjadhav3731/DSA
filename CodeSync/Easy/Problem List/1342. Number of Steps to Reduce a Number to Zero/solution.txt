@@ -7,7 +7,7 @@
  * Topics: Math, Bit Manipulation
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-17T07:38:56.009Z
+ * Synced: 2026-12-17T07:39:41.321Z
  */
 
 int numberOfSteps(int num) 
@@ -16,10 +16,14 @@ int numberOfSteps(int num)
     iDigit = 0;
     while(num != 0)
     {
-        num = num / 2
-        if(iDigit % 2 == 0)
+        num = num / 2;
+        if(num % 2 == 0)
         {
-
+            iCount++;
+        }
+        else
+        {
+            
         }
     }
 }
