@@ -1,15 +1,14 @@
 {
-  "submissionTimestamp": "2026-12-12T06:38:37.190Z",
-  "runtime": "39 ms",
+  "submissionTimestamp": "2026-12-17T07:33:49.520Z",
+  "runtime": "N/A",
   "memoryUsage": "N/A",
   "difficulty": "Medium",
   "tags": [
-    "Linked List",
-    "Design"
+    "Math"
   ],
   "platform": "LeetCode",
   "language": "Problem List",
   "problemTitle": "0",
-  "problemUrl": "https://leetcode.com/problems/design-linked-list/",
-  "submissionId": "gky80m"
+  "problemUrl": "https://leetcode.com/problems/reverse-integer/",
+  "submissionId": "dlq9uj"
 }
