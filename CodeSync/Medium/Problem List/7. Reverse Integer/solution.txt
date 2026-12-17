@@ -1,0 +1,16 @@
+/*
+ * Platform: LeetCode
+ * Problem: 7. Reverse Integer
+ * URL: https://leetcode.com/problems/reverse-integer/
+ * Language: Problem List
+ * Difficulty: Medium
+ * Topics: Math
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-17T07:35:04.348Z
+ */
+
+int reverse(int x)
+    
+{
+}
