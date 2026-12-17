@@ -5,14 +5,22 @@
  * Language: Problem List
  * Difficulty: Easy
  * Topics: Array, Dynamic Programming
- * Runtime: N/A
+ * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-17T13:17:59.807Z
+ * Synced: 2026-12-17T13:20:38.856Z
  */
 
-int** arr = (int**)malloc(numRows * sizeof(int*));
+/**
+ * Return an array of arrays of size *returnSize.
+ * The sizes of the arrays are returned as *returnColumnSizes array.
+ * Note: Both returned array and *columnSizes array must be malloced, assume caller calls free().
+ */
+int** generate(int numRows, int* returnSize, int** returnColumnSizes) 
+{
+    int i = 0 , j = 0;
+    int** arr = (int**)malloc(numRows * sizeof(int*));
 
-    *returnColoumnSizes = (*int)malloc(numRows *sizeof(int));
+    *returnColumnSizes = (int*)malloc(numRows *sizeof(int));
 
     *returnSize = numRows;
 
@@ -24,6 +32,7 @@ int** arr = (int**)malloc(numRows * sizeof(int*));
         for(j = 0; j <= i; j++)
         {
             if(j == 0 || j == i)
+            {
                 arr[i][j] = 1;
             }
             else
@@ -32,7 +41,5 @@ int** arr = (int**)malloc(numRows * sizeof(int*));
             }
         }
     }
-    int i = 0 , j = 0;
     return arr;
-            {
 }
