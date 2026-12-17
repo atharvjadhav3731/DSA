@@ -1,6 +1,6 @@
 {
-  "submissionTimestamp": "2026-12-17T07:43:32.422Z",
-  "runtime": "N/A",
+  "submissionTimestamp": "2026-12-17T07:47:08.899Z",
+  "runtime": "0 ms",
   "memoryUsage": "N/A",
   "difficulty": "Easy",
   "tags": [
@@ -11,5 +11,5 @@
   "language": "Problem List",
   "problemTitle": "1342. Number of Steps to Reduce a Number to Zero",
   "problemUrl": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/",
-  "submissionId": "icdmmh"
+  "submissionId": "k1gpr9"
 }
