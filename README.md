@@ -19,7 +19,7 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 | Love Babbar Sheet | 8 | 445 |
 | Code Army Sheet | 0 | 726 |
 | GFG 160 | 3 | 160 |
-| CSES Problem Set | 1 | 300 |
+| CSES Problem Set | 2 | 300 |
 | InterviewBit Sets | 1 | 200 |
 | Nishant Chahar 151 | 6 | 151 |
 | Kushal Vijay Patterns | 4 | 100 |
