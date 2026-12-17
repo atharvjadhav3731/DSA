@@ -1,15 +1,15 @@
 {
-  "submissionTimestamp": "2026-12-17T07:35:51.695Z",
+  "submissionTimestamp": "2026-12-17T10:07:34.219Z",
   "runtime": "N/A",
   "memoryUsage": "N/A",
   "difficulty": "Easy",
   "tags": [
-    "Math",
-    "Bit Manipulation"
+    "Array",
+    "Dynamic Programming"
   ],
   "platform": "LeetCode",
   "language": "Problem List",
   "problemTitle": "0",
-  "problemUrl": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/",
-  "submissionId": "semwxa"
+  "problemUrl": "https://leetcode.com/problems/pascals-triangle/",
+  "submissionId": "49skc8"
 }
