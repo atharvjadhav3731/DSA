@@ -7,7 +7,7 @@
  * Topics: Array, Dynamic Programming
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-17T13:11:11.148Z
+ * Synced: 2026-12-17T13:11:56.424Z
  */
 
 /**
@@ -21,5 +21,9 @@ int** generate(int numRows, int* returnSize, int** returnColumnSizes)
     int i = 0 , j = 0;
     int** arr = (int**)malloc(numRows * sizeof(int*));
 
-    *returnColoumnSizes = (*int)malloc(numRows )
+    *returnColoumnSizes = (*int)malloc(numRows *sizeof(int));
+
+    *returnSize = numRows;
+
+    for(i = 0 , i<numRo)
 }
