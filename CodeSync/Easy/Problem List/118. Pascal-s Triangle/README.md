@@ -7,7 +7,7 @@
 - Runtime: N/A
 - Memory: N/A
 - Problem URL: https://leetcode.com/problems/pascals-triangle/
-- Synced: 2026-12-17T12:49:15.831Z
+- Synced: 2026-12-17T12:50:01.527Z
 
 ## Problem Description
 
