@@ -7,7 +7,7 @@
  * Topics: Array, Dynamic Programming
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-17T13:14:04.991Z
+ * Synced: 2026-12-17T13:17:59.807Z
  */
 
 int** arr = (int**)malloc(numRows * sizeof(int*));
@@ -23,8 +23,7 @@ int** arr = (int**)malloc(numRows * sizeof(int*));
 
         for(j = 0; j <= i; j++)
         {
-                        if(j == 0 || j == i)
-            {
+            if(j == 0 || j == i)
                 arr[i][j] = 1;
             }
             else
@@ -35,4 +34,5 @@ int** arr = (int**)malloc(numRows * sizeof(int*));
     }
     int i = 0 , j = 0;
     return arr;
+            {
 }
