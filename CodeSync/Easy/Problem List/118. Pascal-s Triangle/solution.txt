@@ -7,7 +7,7 @@
  * Topics: Array, Dynamic Programming
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-17T12:47:16.042Z
+ * Synced: 2026-12-17T12:48:20.042Z
  */
 
 /**
@@ -17,6 +17,6 @@
  calls free().
  */
 int** generate(int numRows, int* returnSize, int** returnColumnSizes) 
-    
+    for
 {
 }
