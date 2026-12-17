@@ -7,19 +7,10 @@
  * Topics: Array, Dynamic Programming
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-17T13:12:41.785Z
+ * Synced: 2026-12-17T13:14:04.991Z
  */
 
-/**
- * Return an array of arrays of size *returnSize.
- * The sizes of the arrays are returned as *returnColumnSizes array.
- * Note: Both returned array and *columnSizes array must be malloced, assume 
- caller calls free().
- */
-int** generate(int numRows, int* returnSize, int** returnColumnSizes) 
-{
-    int i = 0 , j = 0;
-    int** arr = (int**)malloc(numRows * sizeof(int*));
+int** arr = (int**)malloc(numRows * sizeof(int*));
 
     *returnColoumnSizes = (*int)malloc(numRows *sizeof(int));
 
@@ -28,6 +19,20 @@ int** generate(int numRows, int* returnSize, int** returnColumnSizes)
     for(i = 0;i<numRows; i++)
     {
         arr[i] = (int*)malloc((i + 1) * sizeof(int));
-    }
         (*returnColumnSizes)[i] = i + 1;
+
+        for(j = 0; j <= i; j++)
+        {
+                        if(j == 0 || j == i)
+            {
+                arr[i][j] = 1;
+            }
+            else
+            {
+                arr[i][j] = arr[i-1][j-1] + arr[i-1][j];
+            }
+        }
+    }
+    int i = 0 , j = 0;
+    return arr;
 }
