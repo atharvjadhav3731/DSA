@@ -1,0 +1,22 @@
+/*
+ * Platform: LeetCode
+ * Problem: 118. Pascal's Triangle
+ * URL: https://leetcode.com/problems/pascals-triangle/
+ * Language: Problem List
+ * Difficulty: Easy
+ * Topics: Array, Dynamic Programming
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2026-12-17T10:08:38.455Z
+ */
+
+/**
+ * Return an array of arrays of size *returnSize.
+ * The sizes of the arrays are returned as *returnColumnSizes array.
+ * Note: Both returned array and *columnSizes array must be malloced, assume caller 
+ calls free().
+ */
+int** generate(int numRows, int* returnSize, int** returnColumnSizes) 
+    
+{
+}
