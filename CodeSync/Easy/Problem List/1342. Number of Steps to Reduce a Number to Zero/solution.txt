@@ -5,26 +5,27 @@
  * Language: Problem List
  * Difficulty: Easy
  * Topics: Math, Bit Manipulation
- * Runtime: N/A
+ * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-17T07:43:32.422Z
+ * Synced: 2026-12-17T07:47:08.899Z
  */
 
 int numberOfSteps(int num) 
 {
     int iCount = 0;
-    iDigit = 0;
+    int iDigit = 0;
     while(num != 0)
-    {
-        num = num / 2;
+    {  
         if(num % 2 == 0)
         {
-            iCount++;
+            num = num / 2;
         }
         else if(num % 2 == 1)
         {
             num = num -1;
+            iCount++;
         }
     }
+    return iCount;
             iCount++;
 }
