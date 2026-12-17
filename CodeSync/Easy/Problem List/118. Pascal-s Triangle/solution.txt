@@ -7,16 +7,17 @@
  * Topics: Array, Dynamic Programming
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-17T12:49:15.831Z
+ * Synced: 2026-12-17T12:50:01.527Z
  */
 
 /**
  * Return an array of arrays of size *returnSize.
  * The sizes of the arrays are returned as *returnColumnSizes array.
- * Note: Both returned array and *columnSizes array must be malloced, assume caller 
- calls free().
+ * Note: Both returned array and *columnSizes array must be malloced, assume 
+ caller calls free().
  */
 int** generate(int numRows, int* returnSize, int** returnColumnSizes) 
-    for(numRows = 1; numRows  )
 {
+    int itemp = num
+    for(numRows = 1; numRows <= ) 
 }
