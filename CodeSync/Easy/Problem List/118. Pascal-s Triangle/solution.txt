@@ -7,7 +7,7 @@
  * Topics: Array, Dynamic Programming
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-17T12:54:23.968Z
+ * Synced: 2026-12-17T12:55:09.831Z
  */
 
 /**
@@ -24,7 +24,7 @@ int** generate(int numRows, int* returnSize, int** returnColumnSizes)
         for(returnColumnSizes = 1; returnColumnSizes< itemp2; returnColumnSizes++)
     int itemp2 = returnColoumnSizes;
         {
-            if()
+            printf("%d",numRows)
         }
     } 
 }
