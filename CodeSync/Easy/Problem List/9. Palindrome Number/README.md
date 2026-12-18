@@ -3,11 +3,11 @@
 - Platform: LeetCode
 - Language: Problem List
 - Difficulty: Easy
-- Topics: Math
+- Topics: Uncategorized
 - Runtime: 0 ms
 - Memory: N/A
 - Problem URL: https://leetcode.com/problems/palindrome-number/
-- Synced: 2026-12-16T09:03:05.550Z
+- Synced: 2026-12-18T19:14:49.445Z
 
 ## Problem Description
 
@@ -15,4 +15,4 @@ Given an integer x, return true if x is a palindrome, and false otherwise. Origi
 
 ## Explanation
 
-This solution was accepted on LeetCode using Problem List. The detected topics are Math. Review the synced source file for the implementation details.
+This solution was accepted on LeetCode using Problem List. Review the synced source file for the implementation details.
