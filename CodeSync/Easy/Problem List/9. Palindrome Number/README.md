@@ -7,7 +7,7 @@
 - Runtime: 0 ms
 - Memory: 8.31 MB
 - Problem URL: https://leetcode.com/problems/palindrome-number/
-- Synced: 2026-12-18T19:19:50.763Z
+- Synced: 2026-12-18T19:25:59.126Z
 
 ## Problem Description
 
