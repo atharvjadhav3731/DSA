@@ -6,8 +6,8 @@
  * Difficulty: Easy
  * Topics: Uncategorized
  * Runtime: 0 ms
- * Memory: N/A
- * Synced: 2026-12-18T19:14:49.445Z
+ * Memory: 8.31 MB
+ * Synced: 2026-12-18T19:15:55.714Z
  */
 
 bool isPalindrome(int x) 
