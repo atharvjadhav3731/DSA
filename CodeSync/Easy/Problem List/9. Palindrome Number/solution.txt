@@ -4,10 +4,10 @@
  * URL: https://leetcode.com/problems/palindrome-number/
  * Language: Problem List
  * Difficulty: Easy
- * Topics: Math
+ * Topics: Uncategorized
  * Runtime: 0 ms
  * Memory: N/A
- * Synced: 2026-12-16T09:03:05.550Z
+ * Synced: 2026-12-18T19:14:49.445Z
  */
 
 bool isPalindrome(int x) 
@@ -19,4 +19,8 @@ bool isPalindrome(int x)
     itemp = x;
 
     if( x < 0)
+    {
+        return false;
+    }
+    while(x != 0)
     {
