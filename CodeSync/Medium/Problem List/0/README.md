@@ -3,11 +3,11 @@
 - Platform: LeetCode
 - Language: Problem List
 - Difficulty: Medium
-- Topics: Math
+- Topics: Uncategorized
 - Runtime: N/A
 - Memory: N/A
 - Problem URL: https://leetcode.com/problems/reverse-integer/
-- Synced: 2026-12-17T07:33:49.520Z
+- Synced: 2026-12-19T19:00:34.676Z
 
 ## Problem Description
 
@@ -15,4 +15,4 @@ Given a signed 32-bit integer x, return x with its digits reversed. If reversing
 
 ## Explanation
 
-This solution was accepted on LeetCode using Problem List. The detected topics are Math. Review the synced source file for the implementation details.
+This solution was accepted on LeetCode using Problem List. Review the synced source file for the implementation details.
