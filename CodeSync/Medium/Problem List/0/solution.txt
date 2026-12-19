@@ -4,12 +4,13 @@
  * URL: https://leetcode.com/problems/reverse-integer/
  * Language: Problem List
  * Difficulty: Medium
- * Topics: Math
+ * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-17T07:33:49.520Z
+ * Synced: 2026-12-19T19:00:34.676Z
  */
 
-int reverse(int x){
-
+int reverse(int x)
+{
+    
 }
