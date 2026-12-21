@@ -1,0 +1,26 @@
+/*
+ * Platform: LeetCode
+ * Problem: 217. Contains Duplicate
+ * URL: https://leetcode.com/problems/contains-duplicate/
+ * Language: Problem List
+ * Difficulty: Easy
+ * Topics: Uncategorized
+ * Runtime: 0 ms
+ * Memory: N/A
+ * Synced: 2026-12-21T18:30:36.689Z
+ */
+
+class Solution {
+    public boolean containsDuplicate(int[] nums) {
+        HashSet<Integer> seen = new HashSet<>();
+
+        for (int num : nums) {
+            if (seen.contains(num)) {
+                return true;
+            }
+            seen.add(num);
+        }
+
+        return false;
+    }
+}
