@@ -1,16 +1,15 @@
 /*
  * Platform: LeetCode
  * Problem: 0
- * URL: https://leetcode.com/problems/reverse-integer/
+ * URL: https://leetcode.com/problems/next-permutation/
  * Language: Problem List
  * Difficulty: Medium
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-19T19:00:34.676Z
+ * Synced: 2026-12-22T17:18:20.584Z
  */
 
-int reverse(int x)
-{
+void nextPermutation(int* nums, int numsSize) {
     
 }
