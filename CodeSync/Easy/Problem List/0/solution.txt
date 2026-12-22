@@ -1,15 +1,15 @@
 /*
  * Platform: LeetCode
  * Problem: 0
- * URL: https://leetcode.com/problems/remove-duplicates-from-sorted-array/
+ * URL: https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
  * Language: Problem List
  * Difficulty: Easy
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-22T17:18:06.725Z
+ * Synced: 2026-12-22T17:18:31.241Z
  */
 
-int removeDuplicates(int* nums, int numsSize) {
+int maxProfit(int* prices, int pricesSize) {
     
 }
