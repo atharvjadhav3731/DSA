@@ -1,5 +1,5 @@
 {
-  "submissionTimestamp": "2026-12-22T17:18:49.033Z",
+  "submissionTimestamp": "2026-12-22T17:18:53.992Z",
   "runtime": "N/A",
   "memoryUsage": "N/A",
   "difficulty": "Medium",
@@ -9,6 +9,6 @@
   "platform": "LeetCode",
   "language": "Problem List",
   "problemTitle": "0",
-  "problemUrl": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
-  "submissionId": "1qgc98"
+  "problemUrl": "https://leetcode.com/problems/maximum-product-subarray/",
+  "submissionId": "owpuos"
 }
