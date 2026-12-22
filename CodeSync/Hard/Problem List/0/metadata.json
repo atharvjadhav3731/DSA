@@ -1,18 +1,14 @@
 {
-  "submissionTimestamp": "2026-12-13T18:54:46.146Z",
+  "submissionTimestamp": "2026-12-22T17:18:44.265Z",
   "runtime": "N/A",
   "memoryUsage": "N/A",
   "difficulty": "Hard",
   "tags": [
-    "Array",
-    "Two Pointers",
-    "Dynamic Programming",
-    "Stack",
-    "Monotonic Stack"
+    "Uncategorized"
   ],
   "platform": "LeetCode",
   "language": "Problem List",
   "problemTitle": "0",
-  "problemUrl": "https://leetcode.com/problems/trapping-rain-water/",
-  "submissionId": "l90djm"
+  "problemUrl": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/",
+  "submissionId": "1qgc98"
 }
