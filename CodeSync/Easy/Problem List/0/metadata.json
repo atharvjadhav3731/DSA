@@ -1,5 +1,5 @@
 {
-  "submissionTimestamp": "2026-12-22T17:18:59.505Z",
+  "submissionTimestamp": "2026-12-22T17:19:06.999Z",
   "runtime": "N/A",
   "memoryUsage": "N/A",
   "difficulty": "Easy",
@@ -9,6 +9,6 @@
   "platform": "LeetCode",
   "language": "Problem List",
   "problemTitle": "0",
-  "problemUrl": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
-  "submissionId": "61bwo6"
+  "problemUrl": "https://leetcode.com/problems/contains-duplicate/",
+  "submissionId": "ydf16n"
 }
