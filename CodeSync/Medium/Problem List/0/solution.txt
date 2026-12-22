@@ -1,15 +1,15 @@
 /*
  * Platform: LeetCode
  * Problem: 0
- * URL: https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/
+ * URL: https://leetcode.com/problems/maximum-product-subarray/
  * Language: Problem List
  * Difficulty: Medium
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-22T17:18:49.033Z
+ * Synced: 2026-12-22T17:18:53.992Z
  */
 
-int findMin(int* nums, int numsSize) {
+int maxProduct(int* nums, int numsSize) {
     
 }
