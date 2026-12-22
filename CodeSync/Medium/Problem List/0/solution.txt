@@ -1,15 +1,15 @@
 /*
  * Platform: LeetCode
  * Problem: 0
- * URL: https://leetcode.com/problems/next-permutation/
+ * URL: https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/
  * Language: Problem List
  * Difficulty: Medium
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-22T17:18:20.584Z
+ * Synced: 2026-12-22T17:18:49.033Z
  */
 
-void nextPermutation(int* nums, int numsSize) {
+int findMin(int* nums, int numsSize) {
     
 }
