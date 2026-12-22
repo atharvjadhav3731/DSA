@@ -1,35 +1,15 @@
 /*
  * Platform: LeetCode
  * Problem: 0
- * URL: https://leetcode.com/problems/pascals-triangle/
+ * URL: https://leetcode.com/problems/remove-duplicates-from-sorted-array/
  * Language: Problem List
  * Difficulty: Easy
- * Topics: Array, Dynamic Programming
+ * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-17T13:18:59.909Z
+ * Synced: 2026-12-22T17:18:06.725Z
  */
 
-/**
- * Return an array of arrays of size *returnSize.
- * The sizes of the arrays are returned as *returnColumnSizes array.
- * Note: Both returned array and *columnSizes array must be malloced, assume 
- caller calls free().
- */
-int** generate(int numRows, int* returnSize, int** returnColumnSizes) 
-{
-    int i = 0 , j = 0;
-    int** arr = (int**)malloc(numRows * sizeof(int*));
-
-    *returnColumnSizes = (*int)malloc(numRows *sizeof(int));
-
-    *returnSize = numRows;
-
-    for(i = 0;i<numRows; i++)
-    {
-        arr[i] = (int*)malloc((i + 1) * sizeof(int));
-        (*returnColumnSizes)[i] = i + 1;
-
-        for(j = 0; j <= i; j++)
-        {
-            if(j == 0 || j == i)
+int removeDuplicates(int* nums, int numsSize) {
+    
+}
