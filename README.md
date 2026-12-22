@@ -6,15 +6,15 @@ CodeSync automatically tracks your progress across curated coding sheets. Here i
 
 | Coding Sheet | Solved | Total |
 | :--- | :--- | :--- |
-| Blind 75 | 16 | 75 |
+| Blind 75 | 17 | 75 |
 | Grind 75 | 11 | 75 |
 | Grind 169 | 11 | 169 |
-| Neetcode 150 | 18 | 150 |
+| Neetcode 150 | 19 | 150 |
 | LeetCode 75 | 6 | 75 |
-| Top Interview 150 | 16 | 150 |
+| Top Interview 150 | 17 | 150 |
 | LeetCode 100 Most Liked | 13 | 100 |
 | SQL 50 | 0 | 50 |
-| Strivers A2Z DSA Sheet | 24 | 455 |
+| Strivers A2Z DSA Sheet | 25 | 455 |
 | Striver SDE Sheet | 17 | 191 |
 | Love Babbar Sheet | 8 | 445 |
 | Code Army Sheet | 0 | 726 |
