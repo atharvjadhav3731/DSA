@@ -1,15 +1,14 @@
 {
-  "submissionTimestamp": "2026-12-17T13:18:59.909Z",
+  "submissionTimestamp": "2026-12-22T17:18:06.725Z",
   "runtime": "N/A",
   "memoryUsage": "N/A",
   "difficulty": "Easy",
   "tags": [
-    "Array",
-    "Dynamic Programming"
+    "Uncategorized"
   ],
   "platform": "LeetCode",
   "language": "Problem List",
   "problemTitle": "0",
-  "problemUrl": "https://leetcode.com/problems/pascals-triangle/",
-  "submissionId": "maw0lf"
+  "problemUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/",
+  "submissionId": "8ybbz7"
 }
