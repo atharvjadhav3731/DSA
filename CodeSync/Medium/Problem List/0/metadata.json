@@ -1,5 +1,5 @@
 {
-  "submissionTimestamp": "2026-12-19T19:00:34.676Z",
+  "submissionTimestamp": "2026-12-22T17:18:20.584Z",
   "runtime": "N/A",
   "memoryUsage": "N/A",
   "difficulty": "Medium",
@@ -9,6 +9,6 @@
   "platform": "LeetCode",
   "language": "Problem List",
   "problemTitle": "0",
-  "problemUrl": "https://leetcode.com/problems/reverse-integer/",
-  "submissionId": "ikngqf"
+  "problemUrl": "https://leetcode.com/problems/next-permutation/",
+  "submissionId": "96c4d5"
 }
