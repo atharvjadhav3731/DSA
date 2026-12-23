@@ -1,15 +1,14 @@
 {
-  "submissionTimestamp": "2026-12-17T13:20:38.856Z",
-  "runtime": "0 ms",
+  "submissionTimestamp": "2026-12-23T17:21:25.163Z",
+  "runtime": "N/A",
   "memoryUsage": "N/A",
   "difficulty": "Easy",
   "tags": [
-    "Array",
-    "Dynamic Programming"
+    "Uncategorized"
   ],
   "platform": "LeetCode",
   "language": "Problem List",
   "problemTitle": "118. Pascal's Triangle",
   "problemUrl": "https://leetcode.com/problems/pascals-triangle/",
-  "submissionId": "gi8gpx"
+  "submissionId": "30qbjo"
 }
