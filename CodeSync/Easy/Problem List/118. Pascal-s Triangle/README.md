@@ -3,11 +3,11 @@
 - Platform: LeetCode
 - Language: Problem List
 - Difficulty: Easy
-- Topics: Array, Dynamic Programming
-- Runtime: 0 ms
+- Topics: Uncategorized
+- Runtime: N/A
 - Memory: N/A
 - Problem URL: https://leetcode.com/problems/pascals-triangle/
-- Synced: 2026-12-17T13:20:38.856Z
+- Synced: 2026-12-23T17:21:25.163Z
 
 ## Problem Description
 
@@ -15,4 +15,4 @@ You are given an integer numRows. Return the first numRows of Pascal's triangle.
 
 ## Explanation
 
-This solution was accepted on LeetCode using Problem List. The detected topics are Array, Dynamic Programming. Review the synced source file for the implementation details.
+This solution was accepted on LeetCode using Problem List. Review the synced source file for the implementation details.
