@@ -1,16 +1,14 @@
 {
-  "submissionTimestamp": "2026-12-12T10:28:02.327Z",
+  "submissionTimestamp": "2026-12-24T18:46:51.932Z",
   "runtime": "0 ms",
-  "memoryUsage": "8.25 MB",
+  "memoryUsage": "N/A",
   "difficulty": "Easy",
   "tags": [
-    "Math",
-    "Bit Manipulation",
-    "Recursion"
+    "Uncategorized"
   ],
   "platform": "LeetCode",
   "language": "Problem List",
   "problemTitle": "231. Power of Two",
   "problemUrl": "https://leetcode.com/problems/power-of-two/",
-  "submissionId": "pt5r1s"
+  "submissionId": "dm7xer"
 }
