@@ -1,15 +1,18 @@
 /*
  * Platform: LeetCode
  * Problem: 0
- * URL: https://leetcode.com/problems/maximum-product-subarray/
+ * URL: https://leetcode.com/problems/product-of-array-except-self/
  * Language: Problem List
  * Difficulty: Medium
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-22T17:18:53.992Z
+ * Synced: 2026-12-24T18:46:42.377Z
  */
 
-int maxProduct(int* nums, int numsSize) {
+/**
+ * Note: The returned array must be malloced, assume caller calls free().
+ */
+int* productExceptSelf(int* nums, int numsSize, int* returnSize) {
     
 }
