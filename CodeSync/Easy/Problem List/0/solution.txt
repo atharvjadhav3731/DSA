@@ -1,26 +1,15 @@
 /*
  * Platform: LeetCode
  * Problem: 0
- * URL: https://leetcode.com/problems/contains-duplicate/
+ * URL: https://leetcode.com/problems/valid-anagram/
  * Language: Problem List
  * Difficulty: Easy
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-22T17:19:06.999Z
+ * Synced: 2026-12-24T18:46:35.014Z
  */
 
-class Solution {
-    public boolean containsDuplicate(int[] nums) {
-        HashSet<Integer> seen = new HashSet<>();
-
-        for (int num : nums) {
-            if (seen.contains(num)) {
-                return true;
-            }
-            seen.add(num);
-        }
-
-        return false;
-    }
+bool isAnagram(char* s, char* t) {
+    
 }
