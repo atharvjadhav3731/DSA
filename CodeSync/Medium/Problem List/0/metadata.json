@@ -1,5 +1,5 @@
 {
-  "submissionTimestamp": "2026-12-22T17:18:53.992Z",
+  "submissionTimestamp": "2026-12-24T18:46:42.377Z",
   "runtime": "N/A",
   "memoryUsage": "N/A",
   "difficulty": "Medium",
@@ -9,6 +9,6 @@
   "platform": "LeetCode",
   "language": "Problem List",
   "problemTitle": "0",
-  "problemUrl": "https://leetcode.com/problems/maximum-product-subarray/",
-  "submissionId": "owpuos"
+  "problemUrl": "https://leetcode.com/problems/product-of-array-except-self/",
+  "submissionId": "m6ue1g"
 }
