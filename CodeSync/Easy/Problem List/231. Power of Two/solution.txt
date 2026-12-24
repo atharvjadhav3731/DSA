@@ -4,10 +4,10 @@
  * URL: https://leetcode.com/problems/power-of-two/
  * Language: Problem List
  * Difficulty: Easy
- * Topics: Math, Bit Manipulation, Recursion
+ * Topics: Uncategorized
  * Runtime: 0 ms
- * Memory: 8.25 MB
- * Synced: 2026-12-12T10:28:02.327Z
+ * Memory: N/A
+ * Synced: 2026-12-24T18:46:51.932Z
  */
 
 bool isPowerOfTwo(int n) 
@@ -21,3 +21,4 @@ bool isPowerOfTwo(int n)
         return true;
     }
     return false;
+}
