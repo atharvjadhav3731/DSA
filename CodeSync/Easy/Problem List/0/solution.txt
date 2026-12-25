@@ -1,18 +1,29 @@
 /*
  * Platform: LeetCode
  * Problem: 0
- * URL: https://leetcode.com/problems/plus-one/
+ * URL: https://leetcode.com/problems/pascals-triangle/
  * Language: Problem List
  * Difficulty: Easy
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-25T18:56:46.746Z
+ * Synced: 2026-12-25T18:58:08.601Z
  */
 
 /**
- * Note: The returned array must be malloced, assume caller calls free().
+ * Return an array of arrays of size *returnSize.
+ * The sizes of the arrays are returned as *returnColumnSizes array.
+ * Note: Both returned array and *columnSizes array must be malloced, assume 
+ caller calls free().
  */
-int* plusOne(int* digits, int digitsSize, int* returnSize) {
-    
-}
+int** generate(int numRows, int* returnSize, int** returnColumnSizes) 
+{
+    int i = 0 , j = 0;
+    int** arr = (int**)malloc(numRows * sizeof(int*));
+
+    *returnColumnSizes = (int*)malloc(numRows *sizeof(int));
+
+    *returnSize = numRows;
+
+    for(i = 0;i<numRows; i++)
+    {
