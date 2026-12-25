@@ -1,15 +1,15 @@
 /*
  * Platform: LeetCode
  * Problem: 0
- * URL: https://leetcode.com/problems/valid-anagram/
+ * URL: https://leetcode.com/problems/valid-parentheses/
  * Language: Problem List
  * Difficulty: Easy
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-24T18:46:35.014Z
+ * Synced: 2026-12-25T18:56:24.288Z
  */
 
-bool isAnagram(char* s, char* t) {
+bool isValid(char* s) {
     
 }
