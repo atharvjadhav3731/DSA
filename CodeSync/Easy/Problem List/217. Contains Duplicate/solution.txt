@@ -5,9 +5,9 @@
  * Language: Problem List
  * Difficulty: Easy
  * Topics: Uncategorized
- * Runtime: 0 ms
- * Memory: N/A
- * Synced: 2026-12-21T18:30:36.689Z
+ * Runtime: 22 ms
+ * Memory: 107.82 MB
+ * Synced: 2026-12-26T18:26:02.547Z
  */
 
 class Solution {
