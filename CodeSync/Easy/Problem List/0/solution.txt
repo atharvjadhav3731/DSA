@@ -1,29 +1,15 @@
 /*
  * Platform: LeetCode
  * Problem: 0
- * URL: https://leetcode.com/problems/pascals-triangle/
+ * URL: https://leetcode.com/problems/valid-parentheses/
  * Language: Problem List
  * Difficulty: Easy
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-25T18:58:08.601Z
+ * Synced: 2026-12-26T18:23:38.909Z
  */
 
-/**
- * Return an array of arrays of size *returnSize.
- * The sizes of the arrays are returned as *returnColumnSizes array.
- * Note: Both returned array and *columnSizes array must be malloced, assume 
- caller calls free().
- */
-int** generate(int numRows, int* returnSize, int** returnColumnSizes) 
-{
-    int i = 0 , j = 0;
-    int** arr = (int**)malloc(numRows * sizeof(int*));
-
-    *returnColumnSizes = (int*)malloc(numRows *sizeof(int));
-
-    *returnSize = numRows;
-
-    for(i = 0;i<numRows; i++)
-    {
+bool isValid(char* s) {
+    
+}
