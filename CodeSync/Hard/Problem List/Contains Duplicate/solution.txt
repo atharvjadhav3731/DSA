@@ -1,0 +1,26 @@
+/*
+ * Platform: LeetCode
+ * Problem: Contains Duplicate
+ * URL: https://leetcode.com/problems/contains-duplicate/
+ * Language: Problem List
+ * Difficulty: Hard
+ * Topics: Uncategorized
+ * Runtime: 22 ms
+ * Memory: 107.82 MB
+ * Synced: 2026-12-26T18:25:17.010Z
+ */
+
+class Solution {
+    public boolean containsDuplicate(int[] nums) {
+        HashSet<Integer> seen = new HashSet<>();
+
+        for (int num : nums) {
+            if (seen.contains(num)) {
+                return true;
+            }
+            seen.add(num);
+        }
+
+        return false;
+    }
+}
