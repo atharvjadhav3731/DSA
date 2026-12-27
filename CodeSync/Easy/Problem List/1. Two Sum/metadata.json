@@ -1,15 +1,14 @@
 {
-  "submissionTimestamp": "2026-12-16T08:41:41.191Z",
+  "submissionTimestamp": "2026-12-27T18:58:40.680Z",
   "runtime": "0 ms",
-  "memoryUsage": "46.75 MB",
+  "memoryUsage": "N/A",
   "difficulty": "Easy",
   "tags": [
-    "Array",
-    "Hash Table"
+    "Uncategorized"
   ],
   "platform": "LeetCode",
   "language": "Problem List",
   "problemTitle": "1. Two Sum",
   "problemUrl": "https://leetcode.com/problems/two-sum/",
-  "submissionId": "plii1b"
+  "submissionId": "w4iz1g"
 }
