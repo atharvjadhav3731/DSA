@@ -7,7 +7,7 @@
 - Runtime: N/A
 - Memory: N/A
 - Problem URL: https://leetcode.com/problems/search-in-a-binary-search-tree/
-- Synced: 2026-12-30T11:58:21.616Z
+- Synced: 2026-12-30T11:59:40.942Z
 
 ## Problem Description
 
