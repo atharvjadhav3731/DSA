@@ -1,5 +1,5 @@
 {
-  "submissionTimestamp": "2026-12-26T18:24:31.825Z",
+  "submissionTimestamp": "2026-12-30T09:03:31.793Z",
   "runtime": "N/A",
   "memoryUsage": "N/A",
   "difficulty": "Easy",
@@ -9,6 +9,6 @@
   "platform": "LeetCode",
   "language": "Problem List",
   "problemTitle": "0",
-  "problemUrl": "https://leetcode.com/problems/contains-duplicate/",
-  "submissionId": "ydf16n"
+  "problemUrl": "https://leetcode.com/problems/search-in-a-binary-search-tree/",
+  "submissionId": "ehzha6"
 }
