@@ -7,7 +7,7 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-31T20:01:03.203Z
+ * Synced: 2026-12-31T20:01:49.103Z
  */
 
 struct TreeNode* searchBST(struct TreeNode* root, int val) 
@@ -19,11 +19,11 @@ struct TreeNode* searchBST(struct TreeNode* root, int val)
         {
             return root;
         }
-        else if(val < root -> val*)
+        else if(val < root -> val)
         {
         }
             root = root -> left;
-        else if(val > root -> val*)
+        else if(val > root -> val)
         {
             root = root -> right;
  */
