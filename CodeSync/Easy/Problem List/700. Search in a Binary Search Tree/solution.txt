@@ -7,11 +7,10 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-31T19:47:43.506Z
+ * Synced: 2026-12-31T19:48:29.065Z
  */
 
-/**
- * Definition for a binary tree node.
+* Definition for a binary tree node.
  * struct TreeNode {
  *     int val;
  *     struct TreeNode *left;
@@ -21,5 +20,6 @@
 struct TreeNode* searchBST(struct TreeNode* root, int val) 
 {
     int data;
-           
+    struct TreeNode* leftchild;       
+    struct TreeNode* leftchild;       
 }
