@@ -7,7 +7,7 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-31T19:56:20.820Z
+ * Synced: 2026-12-31T19:57:52.169Z
  */
 
 struct TreeNode* searchBST(struct TreeNode* root, int val) 
