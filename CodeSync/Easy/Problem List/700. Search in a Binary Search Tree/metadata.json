@@ -1,5 +1,5 @@
 {
-  "submissionTimestamp": "2026-12-31T20:03:27.196Z",
+  "submissionTimestamp": "2026-12-31T20:04:41.276Z",
   "runtime": "0 ms",
   "memoryUsage": "19.24 MB",
   "difficulty": "Easy",
@@ -10,5 +10,5 @@
   "language": "Problem List",
   "problemTitle": "700. Search in a Binary Search Tree",
   "problemUrl": "https://leetcode.com/problems/search-in-a-binary-search-tree/",
-  "submissionId": "c6wv41"
+  "submissionId": "17q103"
 }
