@@ -5,35 +5,24 @@
  * Language: Problem List
  * Difficulty: Easy
  * Topics: Uncategorized
- * Runtime: N/A
- * Memory: N/A
- * Synced: 2026-12-31T20:01:49.103Z
+ * Runtime: 0 ms
+ * Memory: 19.24 MB
+ * Synced: 2026-12-31T20:03:27.196Z
  */
 
-struct TreeNode* searchBST(struct TreeNode* root, int val) 
-{
-    while(root != NULL)
-
-    {
-        if(root -> val == val)
+else if(val < root -> val)
         {
-            return root;
-        }
-        else if(val < root -> val)
-        {
-        }
             root = root -> left;
+        }
+            return root;
+        {
+        if(root -> val == val)
+    {
+    while(root != NULL)
+        }
         else if(val > root -> val)
         {
             root = root -> right;
- */
- * };
- *     struct TreeNode *right;
- *     struct TreeNode *left;
- *     int val;
- * struct TreeNode {
- * Definition for a binary tree node.
-/**
         }
     }
     return NULL;
