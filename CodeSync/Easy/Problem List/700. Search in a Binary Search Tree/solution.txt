@@ -7,12 +7,12 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-31T19:57:52.169Z
+ * Synced: 2026-12-31T19:58:40.735Z
  */
 
 struct TreeNode* searchBST(struct TreeNode* root, int val) 
 {
-    while(TreeNode* != NULL)
+    while(root != NULL)
 
 typedef struct TreeNode NODE;
 typedef struct TreeNode * PNODE;
@@ -30,6 +30,11 @@ typedef struct TreeNode ** PPNODE;
         else if(val > TreeNode*)
         {
             TreeNode* = right;
-        }
-    }
-}
+ */
+ * };
+ *     struct TreeNode *right;
+ *     struct TreeNode *left;
+ *     int val;
+ * struct TreeNode {
+ * Definition for a binary tree node.
+/**
