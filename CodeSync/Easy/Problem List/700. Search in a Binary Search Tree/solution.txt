@@ -7,7 +7,7 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-31T19:50:06.549Z
+ * Synced: 2026-12-31T19:50:51.984Z
  */
 
 * };
@@ -25,5 +25,5 @@ typedef struct TreeNode ** PPNODE;
 
 int main()
 {
-    
+    strcut node first = 
 }
