@@ -7,7 +7,7 @@
 - Runtime: 0 ms
 - Memory: 19.24 MB
 - Problem URL: https://leetcode.com/problems/search-in-a-binary-search-tree/
-- Synced: 2026-12-31T20:04:41.276Z
+- Synced: 2026-12-31T21:31:24.541Z
 
 ## Problem Description
 
