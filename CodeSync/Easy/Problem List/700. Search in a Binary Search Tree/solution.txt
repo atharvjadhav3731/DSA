@@ -7,14 +7,10 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2026-12-31T19:49:15.477Z
+ * Synced: 2026-12-31T19:50:06.549Z
  */
 
-* struct TreeNode {
- *     int val;
- *     struct TreeNode *left;
- *     struct TreeNode *right;
- * };
+* };
  */
 struct TreeNode* searchBST(struct TreeNode* root, int val) 
 {
@@ -23,6 +19,11 @@ struct TreeNode* searchBST(struct TreeNode* root, int val)
     struct TreeNode* leftchild;       
 }
 
-typedef struct TreeNode* NODE;
-typedef struct TreeNode ** PNODE;
-typedef struct TreeNode ** NODE;
+typedef struct TreeNode NODE;
+typedef struct TreeNode * PNODE;
+typedef struct TreeNode ** PPNODE;
+
+int main()
+{
+    
+}
