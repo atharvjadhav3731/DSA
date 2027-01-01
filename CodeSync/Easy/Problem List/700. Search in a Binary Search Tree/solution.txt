@@ -6,18 +6,24 @@
  * Difficulty: Easy
  * Topics: Uncategorized
  * Runtime: 0 ms
- * Memory: 19.24 MB
- * Synced: 2027-01-01T05:10:12.162Z
+ * Memory: N/A
+ * Synced: 2027-01-01T18:43:33.718Z
  */
 
-else if(val < root -> val)
+/**
+ * Definition for a binary tree node.
+ * struct TreeNode {
+ *     int val;
+ *     struct TreeNode *left;
+ *     struct TreeNode *right;
+ * };
+ */
+
+struct TreeNode* searchBST(struct TreeNode* root, int val) 
+{
+    while(root != NULL)
+    {
+        if(root -> val == val)
         {
-            root = root -> left;
+            return root;
         }
-        else if(val > root -> val)
-        {
-            root = root -> right;
-        }
-    }
-    return NULL;
-}
