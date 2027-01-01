@@ -5,9 +5,9 @@
 - Difficulty: Easy
 - Topics: Uncategorized
 - Runtime: 0 ms
-- Memory: 19.24 MB
+- Memory: N/A
 - Problem URL: https://leetcode.com/problems/search-in-a-binary-search-tree/
-- Synced: 2027-01-01T05:10:12.162Z
+- Synced: 2027-01-01T18:43:33.718Z
 
 ## Problem Description
 
