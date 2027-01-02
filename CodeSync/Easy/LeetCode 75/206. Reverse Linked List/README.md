@@ -7,7 +7,7 @@
 - Runtime: N/A
 - Memory: N/A
 - Problem URL: https://leetcode.com/problems/reverse-linked-list/
-- Synced: 2027-01-02T18:02:06.796Z
+- Synced: 2027-01-02T18:02:54.265Z
 
 ## Problem Description
 
