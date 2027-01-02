@@ -1,0 +1,22 @@
+/*
+ * Platform: LeetCode
+ * Problem: 2095. Delete the Middle Node of a Linked List
+ * URL: https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/
+ * Language: LeetCode 75
+ * Difficulty: Medium
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2027-01-02T18:24:19.838Z
+ */
+
+/**
+ * Definition for singly-linked list.
+ * struct ListNode {
+ *     int val;
+ *     struct ListNode *next;
+ * };
+ */
+struct ListNode* deleteMiddle(struct ListNode* head) {
+    
+}
