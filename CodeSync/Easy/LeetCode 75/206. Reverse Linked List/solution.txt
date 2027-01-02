@@ -1,0 +1,24 @@
+/*
+ * Platform: LeetCode
+ * Problem: 206. Reverse Linked List
+ * URL: https://leetcode.com/problems/reverse-linked-list/
+ * Language: LeetCode 75
+ * Difficulty: Easy
+ * Topics: Uncategorized
+ * Runtime: N/A
+ * Memory: N/A
+ * Synced: 2027-01-02T18:00:23.628Z
+ */
+
+/**
+ * Definition for singly-linked list.
+ * struct ListNode {
+ *     int val;
+ *     struct ListNode *next;
+ * };
+ */
+struct ListNode* reverseList(struct ListNode* head)
+        
+{
+ struct 
+}
