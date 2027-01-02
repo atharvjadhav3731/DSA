@@ -7,18 +7,19 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2027-01-02T18:26:43.804Z
+ * Synced: 2027-01-02T18:27:29.605Z
  */
 
-/**
- * Definition for singly-linked list.
- * struct ListNode {
- *     int val;
+*     int val;
  *     struct ListNode *next;
  * };
  */
 struct ListNode* deleteMiddle(struct ListNode* head) 
     struct ListNode * temp = NULL;
 {
-    if()
+    if(head == NULL)
+    {
+        return
+    }
+    if(head -> )
 }
