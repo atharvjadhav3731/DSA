@@ -7,29 +7,19 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2027-01-02T18:38:15.898Z
+ * Synced: 2027-01-02T18:56:56.643Z
  */
 
-*/
-struct ListNode* deleteMiddle(struct ListNode* head) 
-{
- *     struct ListNode *next;
- * };
- *     int val;
-    struct ListNode * temp = NULL;
-    if(head == NULL)
- * struct ListNode {
- * Definition for singly-linked list.
-/**
-    {
-        return 0;
-    }
-    if(head -> next == NULL)
-    {
-        head = NULL;
-        head = NULL;
-    }
-    else
-    {
+int ipos = 0;
+        int i = 0;
+        struct ListNode* target = NULL;
+        while( temp != NULL)
         int iCount = 0;
-        int ipos = 0;
+    {
+        {
+            temp = temp -> next;
+        struct ListNode* temp = head;
+            iCount++;
+        }
+
+        temp = head;
