@@ -7,7 +7,7 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2027-01-02T18:05:03.025Z
+ * Synced: 2027-01-02T18:06:25.957Z
  */
 
 * Definition for singly-linked list.
@@ -17,16 +17,15 @@
  * };
  */
 struct ListNode* reverseList(struct ListNode* head)
-        PNODE temp = NULL
 {
  struct ListNode NODE;
  struct ListNode * PNODE;
-        temp = first;
 /**
-        while(temp != NULL)
-        {
-            temp = temp -> next;
-        }
+    while(temp != NULL)
+    {
+        head = head -> next;
+    }
 
 
+    
 }
