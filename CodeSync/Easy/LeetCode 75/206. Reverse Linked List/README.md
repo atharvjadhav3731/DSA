@@ -7,7 +7,7 @@
 - Runtime: 0 ms
 - Memory: 11.07 MB
 - Problem URL: https://leetcode.com/problems/reverse-linked-list/
-- Synced: 2027-01-02T18:39:03.685Z
+- Synced: 2027-01-02T18:40:31.429Z
 
 ## Problem Description
 
