@@ -7,19 +7,18 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2027-01-02T18:29:35.155Z
+ * Synced: 2027-01-02T18:30:20.344Z
  */
 
-if(head -> next == NULL)
-    {
-        *head = NULL;
-        head = NULL;
-    }
-    else
-    {
-        struct ListNode temp = NULL
+struct ListNode temp = NULL
         temp = head;
         while( temp != NULL)
         {
-            temp = tem
+            temp = temp -> next;
+            iCount++;
         }
+    }
+        int iCount = 0;
+    {
+    else
+    }
