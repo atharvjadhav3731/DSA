@@ -1,5 +1,5 @@
 {
-  "submissionTimestamp": "2027-01-02T18:25:16.712Z",
+  "submissionTimestamp": "2027-01-02T18:26:43.804Z",
   "runtime": "N/A",
   "memoryUsage": "N/A",
   "difficulty": "Medium",
@@ -10,5 +10,5 @@
   "language": "LeetCode 75",
   "problemTitle": "2095. Delete the Middle Node of a Linked List",
   "problemUrl": "https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/",
-  "submissionId": "s91r1n"
+  "submissionId": "9fmbtj"
 }
