@@ -7,7 +7,7 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2027-01-02T18:35:00.337Z
+ * Synced: 2027-01-02T18:35:45.540Z
  */
 
 {
@@ -17,8 +17,9 @@
                 temp2 = temp2 -> next;
             }
             temp->next = temp -> next -> next;
-
+            target = temp -> next;
+            free(temp);
         }
     }
-            target = temp
+        els
 }
