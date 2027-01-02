@@ -7,11 +7,10 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2027-01-02T18:36:30.837Z
+ * Synced: 2027-01-02T18:37:17.222Z
  */
 
-ipos = (icount + 1) / 2;
-            for(i =1; i<ipos-1;i++)
+for(i =1; i<ipos-1;i++)
             {
                 temp2 = temp2 -> next;
             }
@@ -21,5 +20,18 @@ ipos = (icount + 1) / 2;
         }
         else if(iCount % 2 == 0)
         {
-            ipos = iCount/2)
+            ipos = (iCount/2) + 1;
+        {
+            ipos = (icount + 1) / 2;
+    
+        if(iCount % 2 == 1)
+            for(i =1; i<ipos-1;i++)
+            {
+                temp2 = temp2 -> next;
+            }
+            target = temp -> next;
+            temp->next = temp -> next -> next;
+            free(temp);
         }
+    }
+}
