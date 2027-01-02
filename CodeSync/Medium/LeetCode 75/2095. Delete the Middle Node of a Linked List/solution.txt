@@ -7,7 +7,7 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2027-01-02T18:24:19.838Z
+ * Synced: 2027-01-02T18:25:16.712Z
  */
 
 /**
@@ -17,6 +17,7 @@
  *     struct ListNode *next;
  * };
  */
-struct ListNode* deleteMiddle(struct ListNode* head) {
+struct ListNode* deleteMiddle(struct ListNode* head) 
     
+{
 }
