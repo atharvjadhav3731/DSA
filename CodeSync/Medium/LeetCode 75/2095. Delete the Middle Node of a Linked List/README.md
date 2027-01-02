@@ -7,7 +7,7 @@
 - Runtime: N/A
 - Memory: N/A
 - Problem URL: https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/
-- Synced: 2027-01-02T18:24:19.838Z
+- Synced: 2027-01-02T18:25:16.712Z
 
 ## Problem Description
 
