@@ -7,19 +7,18 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2027-01-02T18:31:59.400Z
+ * Synced: 2027-01-02T18:32:44.488Z
  */
 
-struct ListNode temp = NULL
-        temp = head;
-        while( temp != NULL)
-        {
+{
             temp = temp -> next;
             iCount++;
         }
     
         if(iCount % 2 == 1)
         {
-            ipos = icount + 1) / 2;
+            ipos = (icount + 1) / 2;
+            for(i =1; i<)
         }
     }
+}
