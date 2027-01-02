@@ -1,6 +1,6 @@
 {
-  "submissionTimestamp": "2027-01-02T18:18:07.050Z",
-  "runtime": "N/A",
+  "submissionTimestamp": "2027-01-02T18:23:10.560Z",
+  "runtime": "0 ms",
   "memoryUsage": "N/A",
   "difficulty": "Easy",
   "tags": [
@@ -10,5 +10,5 @@
   "language": "LeetCode 75",
   "problemTitle": "206. Reverse Linked List",
   "problemUrl": "https://leetcode.com/problems/reverse-linked-list/",
-  "submissionId": "qpww65"
+  "submissionId": "8xa4ld"
 }
