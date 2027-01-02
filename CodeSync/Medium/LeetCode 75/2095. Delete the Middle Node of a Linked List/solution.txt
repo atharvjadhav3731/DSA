@@ -7,19 +7,19 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2027-01-02T18:27:29.605Z
+ * Synced: 2027-01-02T18:28:49.708Z
  */
 
-*     int val;
- *     struct ListNode *next;
- * };
- */
-struct ListNode* deleteMiddle(struct ListNode* head) 
-    struct ListNode * temp = NULL;
-{
-    if(head == NULL)
+if(head == NULL)
     {
         return
     }
-    if(head -> )
-}
+    if(head -> next == NULL)
+    {
+        *head = NULL;
+        head = NULL;
+    }
+    else
+    {
+        whil
+    }
