@@ -7,31 +7,29 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2027-01-02T18:37:17.222Z
+ * Synced: 2027-01-02T18:38:15.898Z
  */
 
-for(i =1; i<ipos-1;i++)
-            {
-                temp2 = temp2 -> next;
-            }
-            temp->next = temp -> next -> next;
-            target = temp -> next;
-            free(temp);
-        }
-        else if(iCount % 2 == 0)
-        {
-            ipos = (iCount/2) + 1;
-        {
-            ipos = (icount + 1) / 2;
-    
-        if(iCount % 2 == 1)
-            for(i =1; i<ipos-1;i++)
-            {
-                temp2 = temp2 -> next;
-            }
-            target = temp -> next;
-            temp->next = temp -> next -> next;
-            free(temp);
-        }
+*/
+struct ListNode* deleteMiddle(struct ListNode* head) 
+{
+ *     struct ListNode *next;
+ * };
+ *     int val;
+    struct ListNode * temp = NULL;
+    if(head == NULL)
+ * struct ListNode {
+ * Definition for singly-linked list.
+/**
+    {
+        return 0;
     }
-}
+    if(head -> next == NULL)
+    {
+        head = NULL;
+        head = NULL;
+    }
+    else
+    {
+        int iCount = 0;
+        int ipos = 0;
