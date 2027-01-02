@@ -5,9 +5,9 @@
 - Difficulty: Easy
 - Topics: Uncategorized
 - Runtime: 0 ms
-- Memory: N/A
+- Memory: 11.07 MB
 - Problem URL: https://leetcode.com/problems/reverse-linked-list/
-- Synced: 2027-01-02T18:23:10.560Z
+- Synced: 2027-01-02T18:39:03.685Z
 
 ## Problem Description
 
