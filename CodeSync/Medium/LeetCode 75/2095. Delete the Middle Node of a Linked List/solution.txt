@@ -7,7 +7,7 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2027-01-02T18:31:12.934Z
+ * Synced: 2027-01-02T18:31:59.400Z
  */
 
 struct ListNode temp = NULL
@@ -17,9 +17,9 @@ struct ListNode temp = NULL
             temp = temp -> next;
             iCount++;
         }
-        int iCount = 0;
-    {
-    else
+    
+        if(iCount % 2 == 1)
+        {
+            ipos = icount + 1) / 2;
+        }
     }
-        head = NULL;
-        *head = NULL;
