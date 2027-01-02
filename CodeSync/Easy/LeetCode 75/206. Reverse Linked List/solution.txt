@@ -7,7 +7,7 @@
  * Topics: Uncategorized
  * Runtime: N/A
  * Memory: N/A
- * Synced: 2027-01-02T18:13:24.220Z
+ * Synced: 2027-01-02T18:14:09.853Z
  */
 
 * Definition for singly-linked list.
@@ -25,7 +25,9 @@ struct ListNode* reverseList(struct ListNode* head)
         head = head -> next;
     }
 
-    
+    ListNode* prev = NULL;
         temp -> next = NULL;
         printf(temp -> data);
+    ListNode* curr = head;
+    ListNode* next = NULL; 
 }
